@@ -1,1 +1,1 @@
-window.META = {"generated":1795945646,"last_run":{"ts":1795945386,"ok":1,"players":161,"profiles":0,"secs":51.44947409629822,"error":null},"last_ok":1795945386,"first_scan":1795229176,"scans":331,"world":200};
+window.META = {"generated":1795947405,"last_run":{"ts":1795947217,"ok":1,"players":161,"profiles":0,"secs":52.539793968200684,"error":null},"last_ok":1795947217,"first_scan":1795229176,"scans":332,"world":200};
