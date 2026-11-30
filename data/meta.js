@@ -1,1 +1,1 @@
-window.META = {"generated":1796074923,"last_run":{"ts":1796074577,"ok":0,"players":0,"profiles":0,"secs":0.0,"error":"TimeoutError('Locator.wait_for: Timeout 20000ms exceeded.\\nCall log:\\n  - waiting for locator(\"table#player tbody tr\").first to be visible\\n')"},"last_ok":1796045275,"first_scan":1795229176,"scans":357,"world":200};
+window.META = {"generated":1796076273,"last_run":{"ts":1796076053,"ok":1,"players":168,"profiles":7,"secs":90.9323718547821,"error":null},"last_ok":1796076053,"first_scan":1795229176,"scans":358,"world":200};
