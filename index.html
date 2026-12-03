@@ -1,6 +1,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Nataris Tracker</title>
+<link rel="alternate" type="application/json" title="Player and village data" href="https://areyougarou0.github.io/nataris-map/data/world.json">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,6 +37,7 @@ h1 span{color:var(--muted);font-weight:500}
 @media (max-width:900px){.layout{flex-direction:column;align-items:stretch}.mapcol{flex:none;width:100%}}
 .toolbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;width:100%}
 .toolbar .sp{flex:1}
+.data-link{color:var(--muted);font-size:.85rem}
 button,.tog{font-family:var(--ui);font-size:.9rem;font-weight:600;color:var(--fg);background:var(--panel-2);border:1px solid var(--line);border-radius:3px;padding:5px 10px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
 button:hover,.tog:hover{border-color:#4b7a58;background:#1c3b26}
 button:focus-visible,.tog:focus-within,input:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
@@ -159,6 +161,7 @@ table.t10 td.d{font-family:var(--mono);font-size:.7rem;text-align:right;color:va
           <button id="zmid" type="button">Centre ±40</button>
           <label class="tog"><input id="optLabels" type="checkbox" checked> Names</label>
           <label class="tog"><input id="optArts" type="checkbox" checked> Artifacts</label>
+          <a class="data-link" href="https://areyougarou0.github.io/nataris-map/data/world.json">Data JSON</a>
         </div>
       </div>
       <div class="sec" id="actsec" hidden>
