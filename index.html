@@ -1,6 +1,5 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="robots" content="noindex, nofollow">
 <title>Nataris Tracker</title>
 <link rel="alternate" type="application/json" title="Player and village data" href="https://areyougarou0.github.io/nataris-map/data/world.json">
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -100,7 +99,6 @@ details[open] .chev{transform:rotate(90deg)}
 .artrow .an{font-weight:600;font-size:.92rem}
 .artrow .ah{font-size:.78rem;color:var(--muted)}
 .artrow .ac{font-family:var(--mono);font-size:.72rem;color:var(--muted);text-align:right;font-variant-numeric:tabular-nums}
-.artgrp h3{margin:5px 8px 0;font-size:.95rem;color:var(--gold)}
 .key{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:.8rem;color:var(--muted)}
 .key span{display:inline-flex;align-items:center;gap:5px}
 .act-empty{color:var(--muted);font-size:.86rem;margin:4px 0 8px}
@@ -188,7 +186,7 @@ table.t10 td.d{font-family:var(--mono);font-size:.7rem;text-align:right;color:va
           <span><i class="dia t-Unique"></i> Unique</span>
           <span><i class="dia t-Great"></i> Great</span>
           <span><i class="dia t-Small"></i> Small</span>
-          <span>B boots · T trainers · D diet · A architects · E eagles · C confusion · P storage plan · F fool</span>
+          <span>B boots · T trainers · D diet · A architects · E eagles · P storage plan · F fool</span>
         </div>
         <p class="act-empty" id="noarts" hidden>None entered yet (data/artifacts.js).</p>
         <div class="arts" id="arts"></div>
@@ -202,7 +200,6 @@ document.write('<script src="data/meta.js?v='+NT_V+'"><\/script>');
 document.write('<script src="data/alliances.js?v='+NT_V+'"><\/script>');
 document.write('<script src="data/players.js?v='+NT_V+'"><\/script>');
 document.write('<script src="data/artifacts.js?v='+NT_V+'"><\/script>');
-document.write('<script src="simulated-artifacts.js?v='+NT_V+'"><\/script>');
 document.write('<script src="data/top10.js?v='+NT_V+'"><\/script>');
 document.write('<script src="data/events.js?v='+NT_V+'"><\/script>');
 document.write('<script src="data/history/index.js?v='+NT_V+'"><\/script>');
@@ -213,10 +210,6 @@ const ALLIANCES = window.ALLIANCES || [];
 
 // [name, alliance id, tribe, villages: [name, x, y, pop, capital?], real tag (only for 'other'), pid, first_seen]
 const PLAYERS = window.PLAYERS || [];
-const MIN_POPULATION = 2000;
-const BANNED_PLAYER_ID = 335;
-const BANNED_PLAYER_NAME = 'boldozoi';
-const isBannedName = name => name.trim().toLowerCase() === BANNED_PLAYER_NAME;
 
 // Artifacts: maintained by hand in data/artifacts.js. Linked to villages by coordinates.
 // kind: B boots · T trainers · D diet · A architects · E eagles · P storage plan · F fool
@@ -248,9 +241,7 @@ const TIER_SCALE = {Unique:3.3, Great:2.8, Small:2.3};
 
 // ---------- MODEL ----------
 const AL = Object.fromEntries(ALLIANCES.map(a=>[a.id,a]));
-const players = PLAYERS.filter(([name,,,,,pid,,pop])=>
-  pop >= MIN_POPULATION && Number(pid) !== BANNED_PLAYER_ID && !isBannedName(name)
-).map(([name,al,tribe,vs,tag,pid,first,pop])=>({
+const players = PLAYERS.map(([name,al,tribe,vs,tag,pid,first,pop])=>({
   name, al, tribe, tag, pid, first, pop,
   villages: vs.map(([vn,x,y,pop,cap])=>({name:vn,x,y,pop,cap:!!cap}))
 }));
@@ -267,41 +258,9 @@ players.forEach(p=>{ p.home = p.villages.find(v=>v.cap) || p.villages[0]; });
 const tagOf = p => p.tag || AL[p.al].tag;
 
 const state = { hiddenAl:new Set(), hiddenPl:new Set(), focus:null, hoverPl:null, hoverAl:null, hover:null, sel:null, labels:true, arts:true };
+players.forEach(p=>{ if(p.pop!=null && p.pop<500) state.hiddenPl.add(p.name); });
 function visible(p){ return !state.hiddenAl.has(p.al) && !state.hiddenPl.has(p.name); }
 function fmt(n){ return n==null?'–':n.toLocaleString('en-US'); }
-
-// ---------- SIMULATED ARTIFACTS ----------
-function nearestFreeTile(x,y,occupied){
-  let best=null, bestDist=Infinity;
-  // Search square rings, comparing Euclidean distances across them.
-  for(let r=0; r<=400 && r*r<bestDist; r++){
-    for(let tx=Math.max(-200,x-r); tx<=Math.min(200,x+r); tx++){
-      for(let ty=Math.max(-200,y-r); ty<=Math.min(200,y+r); ty++){
-        if(Math.max(Math.abs(tx-x),Math.abs(ty-y))!==r) continue;
-        const dist=(tx-x)**2+(ty-y)**2;
-        if(dist>=bestDist || occupied.has(tx+'|'+ty)) continue;
-        best=[tx,ty]; bestDist=dist;
-      }
-    }
-  }
-  return best;
-}
-const simulatedArtifacts = (()=>{
-  const requested=window.SIMULATED_ARTIFACTS || [];
-  const occupied=new Set(PLAYERS.flatMap(p=>p[3].map(([,x,y])=>x+'|'+y)));
-  for(const a of ARTIFACTS) occupied.add(a.x+'|'+a.y);
-  const reserved=new Set([...occupied, ...requested.map(([x,y])=>x+'|'+y)]);
-  const placed=[];
-  for(const [x,y,kind,name] of requested){
-    const tile=occupied.has(x+'|'+y) ? nearestFreeTile(x,y,reserved) : [x,y];
-    if(!tile) continue;
-    const [tx,ty]=tile;
-    occupied.add(tx+'|'+ty); reserved.add(tx+'|'+ty);
-    placed.push({x:tx,y:ty,kind,tier:'Unique',name,simulated:true});
-  }
-  return placed;
-})();
-const mapArtifacts = [...ARTIFACTS, ...simulatedArtifacts];
 
 // ---------- CANVAS ----------
 const box = document.getElementById('box');
@@ -429,11 +388,10 @@ function draw(){
 
   // artifacts on top
   if(state.arts){
-    for(const art of mapArtifacts){
-      const v=art.village;
-      if(!art.simulated && (!v || !visible(v.player))) continue;
-      const [sx,sy]=toS(art.x,art.y);
-      const dim = v && dimP(v.player);
+    for(const art of ARTIFACTS){
+      const v=art.village; if(!v || !visible(v.player)) continue;
+      const [sx,sy]=toS(v.x,v.y);
+      const dim = dimP(v.player);
       ctx.globalAlpha = dim ? 0.25 : 1;
       const d = Math.max(sz*TIER_SCALE[art.tier]*0.75, art.tier==='Unique'?15:art.tier==='Great'?13:11);
       const r = d/2;
@@ -442,12 +400,12 @@ function draw(){
         ctx.strokeStyle='rgba(255,210,58,.55)'; ctx.lineWidth=1.5; ctx.stroke();
       }
       ctx.beginPath(); ctx.moveTo(sx,sy-r); ctx.lineTo(sx+r,sy); ctx.lineTo(sx,sy+r); ctx.lineTo(sx-r,sy); ctx.closePath();
-      ctx.fillStyle=v ? AL[v.player.al].color : '#193020'; ctx.fill();
+      ctx.fillStyle=AL[v.player.al].color; ctx.fill();
       ctx.lineWidth=2.2; ctx.strokeStyle=TIER_COLOR[art.tier]; ctx.stroke();
       if(d>=11){
         ctx.font=`700 ${Math.round(d*0.52)}px "Barlow Semi Condensed", sans-serif`;
         ctx.textAlign='center'; ctx.textBaseline='middle';
-        ctx.fillStyle = v && v.player.al!=='none' ? '#0b1a0d' : '#fff';
+        ctx.fillStyle = v.player.al==='none' ? '#fff' : '#0b1a0d';
         ctx.fillText(art.kind, sx, sy+0.5);
       }
     }
@@ -480,19 +438,6 @@ function draw(){
     }
   }
 
-  if(state.arts){
-    ctx.font='700 16px "Barlow Semi Condensed", sans-serif';
-    ctx.textBaseline='middle'; ctx.lineJoin='round';
-    ctx.lineWidth=4; ctx.strokeStyle='#091409'; ctx.fillStyle=TIER_COLOR.Unique;
-    const offset=Math.max(15, sz*TIER_SCALE.Unique*0.75)*0.75+4;
-    for(const art of simulatedArtifacts){
-      const [sx,sy]=toS(art.x,art.y);
-      const labelX=art.x<0 ? sx-offset : sx+offset;
-      ctx.textAlign=art.x<0 ? 'right' : 'left';
-      ctx.strokeText(art.name,labelX,sy); ctx.fillText(art.name,labelX,sy);
-    }
-  }
-
   // highlighted player (hovered in the list)
   if(state.hoverPl || state.hoverAl){
     for(const p of players.filter(q=>visible(q) && hi(q))){
@@ -506,7 +451,7 @@ function draw(){
 
   // hover / selection ring
   for(const v of [state.hover, state.sel]){
-    if(!v || (v.simulated && !state.arts)) continue;
+    if(!v) continue;
     const [sx,sy]=toS(v.x,v.y);
     ctx.beginPath(); ctx.arc(sx,sy,Math.max(9,sz*1.4),0,Math.PI*2);
     ctx.strokeStyle='#ffffff'; ctx.lineWidth=2; ctx.stroke();
@@ -523,29 +468,17 @@ function hit(sx,sy){
     const rad = (v.art&&state.arts) ? Math.max(9, sz*1.3) : Math.max(6, sz*0.8);
     if(d<rad && d<bd){ bd=d; best=v; }
   }
-  if(state.arts){
-    for(const art of simulatedArtifacts){
-      const [x,y]=toS(art.x,art.y);
-      const d=Math.hypot(x-sx,y-sy);
-      if(d<Math.max(9, sz*1.3) && d<=bd){ bd=d; best=art; }
-    }
-  }
   return best;
 }
 function esc(s){ return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
 function showTip(v,sx,sy){
   if(!v){ tip.hidden=true; return; }
-  let h;
-  if(v.simulated){
-    h=`<div class="pn"><i class="dia t-Unique"></i> ${esc(v.name)}</div><div class="row">Simulation · (${v.x}|${v.y})</div>`;
-  } else {
-    const p=v.player, a=AL[p.al];
-    h=`<div class="pn"><i class="sw" style="background:${a.color}"></i>${esc(p.name)}</div>`+
-      `<div class="row">${esc(tagOf(p))}${p.tribe?' · '+p.tribe:''}<b>${fmt(p.pop)} pop</b></div>`+
-      `<div class="row" style="margin-top:4px;color:var(--fg)">${esc(v.name)}${v.cap?' <span style="color:var(--gold)">(capital)</span>':''}</div>`+
-      `<div class="row">(${v.x}|${v.y})</div>`;
-    if(v.art){ const t=v.art; h+=`<div class="art"><div class="pn" style="font-size:.9rem"><i class="dia t-${t.tier}"></i>${esc(t.name)}</div><div class="row"><span${t.neg?' class="neg"':''}>${esc(t.bonus)}</span><b>${t.scope}</b></div></div>`; }
-  }
+  const p=v.player, a=AL[p.al];
+  let h=`<div class="pn"><i class="sw" style="background:${a.color}"></i>${esc(p.name)}</div>`+
+    `<div class="row">${esc(tagOf(p))}${p.tribe?' · '+p.tribe:''}<b>${fmt(p.pop)} pop</b></div>`+
+    `<div class="row" style="margin-top:4px;color:var(--fg)">${esc(v.name)}${v.cap?' <span style="color:var(--gold)">(capital)</span>':''}</div>`+
+    `<div class="row">(${v.x}|${v.y})</div>`;
+  if(v.art){ const t=v.art; h+=`<div class="art"><div class="pn" style="font-size:.9rem"><i class="dia t-${t.tier}"></i>${esc(t.name)}</div><div class="row"><span${t.neg?' class="neg"':''}>${esc(t.bonus)}</span><b>${t.scope}</b></div></div>`; }
   tip.innerHTML=h; tip.hidden=false;
   const bw=box.clientWidth, bh=box.clientHeight, tw=tip.offsetWidth, th=tip.offsetHeight;
   let x=sx+14, y=sy+14;
@@ -589,8 +522,7 @@ function endPtr(e){
   box.classList.remove('drag');
   if(wasClick && e.type==='pointerup'){
     const v=hit(e.offsetX,e.offsetY);
-    if(v?.simulated){ state.sel=v; draw(); }
-    else setFocus(v ? (state.focus===v.player.name?null:v.player.name) : null, false);
+    setFocus(v ? (state.focus===v.player.name?null:v.player.name) : null, false);
     if(v){ state.hover=v; showTip(v,e.offsetX,e.offsetY); }
   }
   drag=null;
@@ -604,11 +536,7 @@ document.getElementById('zin').onclick=()=>zoomAt(W/2,H/2,1.6);
 document.getElementById('zout').onclick=()=>zoomAt(W/2,H/2,1/1.6);
 document.getElementById('zmid').onclick=()=>{ fitBox(-40,40,-40,40,0); draw(); };
 document.getElementById('optLabels').onchange=e=>{ state.labels=e.target.checked; draw(); };
-document.getElementById('optArts').onchange=e=>{
-  state.arts=e.target.checked;
-  if(!state.arts && state.hover?.simulated){ state.hover=null; tip.hidden=true; }
-  draw();
-};
+document.getElementById('optArts').onchange=e=>{ state.arts=e.target.checked; draw(); };
 
 function setFocus(name, zoom){
   state.focus=name;
@@ -676,23 +604,6 @@ for(const a of ALLIANCES){
 }
 
 const artWrap=document.getElementById('arts');
-function zoomToArtifact(t){
-  state.sel=t.village || t;
-  view.cx=t.x; view.cy=t.y; view.s=Math.max(view.s,10);
-  clampView(); draw();
-}
-if(simulatedArtifacts.length){
-  const grp=document.createElement('div'); grp.className='artgrp';
-  grp.style.setProperty('--c', TIER_COLOR.Unique);
-  grp.innerHTML='<h3>Unique artifacts</h3>';
-  for(const t of simulatedArtifacts){
-    const b=document.createElement('button'); b.type='button'; b.className='artrow';
-    b.innerHTML=`<i class="dia t-Unique"></i><div class="an">${esc(t.name)}</div><div class="ac">(${t.x}|${t.y})</div>`;
-    b.addEventListener('click',()=>zoomToArtifact(t));
-    grp.appendChild(b);
-  }
-  artWrap.appendChild(grp);
-}
 // one tinted group per alliance (alliance order), artifacts inside keep tier order
 for(const a of ALLIANCES){
   const list=ARTIFACTS.filter(t=>t.village && t.village.player.al===a.id)
@@ -706,7 +617,7 @@ for(const a of ALLIANCES){
     b.innerHTML=`<i class="dia t-${t.tier}"></i>
       <div style="min-width:0"><div class="an">${esc(t.name)}</div><div class="ah"><b>${esc(v.player.name)}</b> · ${esc(tagOf(v.player))} · <span${t.neg?' class="neg"':''}>${esc(t.bonus)}</span>, ${t.scope.toLowerCase()}</div></div>
       <div class="ac">(${t.x}|${t.y})</div>`;
-    b.addEventListener('click',()=>zoomToArtifact(t));
+    b.addEventListener('click',()=>{ state.sel=v; view.cx=t.x; view.cy=t.y; view.s=Math.max(view.s,10); clampView(); draw(); });
     b.addEventListener('mouseenter',()=>{ state.hoverPl=v.player.name; draw(); });
     b.addEventListener('mouseleave',()=>{ state.hoverPl=null; draw(); });
     grp.appendChild(b);
@@ -729,10 +640,9 @@ new ResizeObserver(resize).observe(box);
 if(document.fonts) document.fonts.ready.then(draw);
 
 // ---------- ACTIVITY (selected player over time) ----------
-document.getElementById('noarts').hidden = !!mapArtifacts.length;
+document.getElementById('noarts').hidden = !!ARTIFACTS.length;
 const META = window.META || {};
 const byPid = new Map(players.map(p=>[p.pid,p]));
-const playerNames = new Set(players.map(p=>p.name));
 const fmtDay = d => d.toLocaleDateString('en-GB',{day:'numeric',month:'short'});
 const fmtT = (ts, withDay) => { const d=new Date(ts*1000);
   const hm = d.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'});
@@ -907,14 +817,14 @@ function t10Base(){
 function renderTop10(){
   document.getElementById('t10tabs').innerHTML=BOARDS.map(([k,l])=>`<button type="button" data-b="${k}" aria-pressed="${k===board}">${l}</button>`).join('');
   document.querySelectorAll('#t10tabs button').forEach(b=>b.onclick=()=>{ board=b.dataset.b; try{sessionStorage.setItem('nt-board',board);}catch(e){} renderTop10(); });
-  const rows=((T10.now||{})[board]||[]).filter(([,name,pid])=>byPid.has(pid) && !isBannedName(name));
+  const rows=(T10.now||{})[board]||[];
   if(!rows.length){ document.getElementById('t10').innerHTML='<p class="act-empty">No data yet.</p>'; return; }
   const b0=t10Base(), base=b0==='gap'?null:b0, prev=new Map(base?(base[1][board]||[]):[]);
   const note=b0==='gap'?` · <span title="the tracker was not running then">no scan ${dwin} earlier</span>`:base?' · Δ vs '+fmtTs(base[0]):'';
   const dbtn=DWIN.map(([k])=>`<button type="button" data-w="${k}" aria-pressed="${k===dwin}">${k}</button>`).join('');
   document.getElementById('t10').innerHTML=`<div class="t10h"><span class="act-sub">scan ${T10.ts?fmtTs(T10.ts):'–'}${note}</span><span class="seg dw">${dbtn}</span></div>
     <table class="t10">${rows.map(([rk,nm,pid,v])=>{ const pv=prev.get(pid), d=!base?null:(pv==null?'new':v-pv); const p=byPid.get(pid);
-      return `<tr><td class="r" style="width:22px">${rk}.</td><td><i class="sw" style="background:${AL[p.al].color};margin-right:5px"></i><button type="button" class="nmb" data-pl="${esc(p.name)}">${esc(nm)}</button></td>
+      return `<tr><td class="r" style="width:22px">${rk}.</td><td>${p?`<i class="sw" style="background:${AL[p.al].color};margin-right:5px"></i><button type="button" class="nmb" data-pl="${esc(p.name)}">${esc(nm)}</button>`:esc(nm)}</td>
       <td class="r">${fmt(v)}</td><td class="d">${d==='new'?'<span class="m">new</span>':d?(d>0?'+':'−')+fmt(Math.abs(d)):''}</td></tr>`; }).join('')}</table>`;
   document.querySelectorAll('#t10 [data-w]').forEach(b=>b.onclick=()=>{ dwin=b.dataset.w; try{sessionStorage.setItem('nt-dwin',dwin);}catch(e){} renderTop10(); });
   bindNames(document.getElementById('t10'));
@@ -923,11 +833,9 @@ function renderTop10(){
 // ---------- EVENTS ----------
 const EV_LABEL={new_player:'new player',new_village:'new village',village_gone:'village gone',village_taken:'village taken',alliance:'alliance',rename:'renamed'};
 function renderEvents(){
-  const ev=(window.EVENTS||[]).filter(([,name,kind,details])=>
-    kind!=='villages' && playerNames.has(name) && !String(details).toLowerCase().includes(BANNED_PLAYER_NAME)
-  ).slice(0,40);
+  const ev=(window.EVENTS||[]).filter(e=>e[2]!=='villages').slice(0,40);
   document.getElementById('events').innerHTML = ev.length ? ev.map(([ts,nm,k,d])=>`<div class="ev"><span class="t">${fmtTs(ts)}</span>
-    <span><button type="button" class="nmb" data-pl="${esc(nm)}">${esc(nm)}</button>
+    <span>${players.some(p=>p.name===nm)?`<button type="button" class="nmb" data-pl="${esc(nm)}">${esc(nm)}</button>`:`<b>${esc(nm)}</b>`}
     <span class="k">· ${EV_LABEL[k]||k} ·</span> ${esc(d)}</span></div>`).join('') : '<p class="act-empty">Nothing yet. New villages, alliance moves and renames show up here.</p>';
   bindNames(document.getElementById('events'));
 }
