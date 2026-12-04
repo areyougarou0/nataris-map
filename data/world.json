@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_successful_scan_utc": "2026-12-04T02:28:06Z",
+  "last_successful_scan_utc": "2026-12-04T02:48:46Z",
   "players": [
     {
       "id": 315,
       "name": "EVIL",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 13171,
+      "population": 13191,
       "villages": [
         {
           "name": "x03. 무신론 사회",
@@ -442,7 +442,7 @@
       "name": "Massaro",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 8351,
+      "population": 8374,
       "villages": [
         {
           "name": "Aprozi",
@@ -916,7 +916,7 @@
       "name": "Gates",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 6033,
+      "population": 6054,
       "villages": [
         {
           "name": "公敵",
@@ -1232,62 +1232,69 @@
       "name": "Tyr",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 4928,
+      "population": 4942,
       "villages": [
         {
-          "name": "01 - Croca",
+          "name": "001",
           "x": 23,
           "y": -60,
-          "population": 1012,
+          "population": 1009,
           "is_capital": true
         },
         {
-          "name": "00 - Ribeira",
+          "name": "000",
           "x": 24,
           "y": -40,
-          "population": 700,
+          "population": 703,
           "is_capital": false
         },
         {
-          "name": "02 - Outeiro",
+          "name": "002",
           "x": 24,
           "y": -62,
-          "population": 715,
+          "population": 721,
           "is_capital": false
         },
         {
-          "name": "03 - Crasto",
+          "name": "003",
           "x": 21,
           "y": -67,
-          "population": 575,
+          "population": 587,
           "is_capital": false
         },
         {
-          "name": "04 - Ucha",
+          "name": "004",
           "x": 23,
           "y": -68,
-          "population": 618,
+          "population": 646,
           "is_capital": false
         },
         {
-          "name": "05 - Torre",
+          "name": "005",
           "x": 24,
           "y": -56,
-          "population": 334,
+          "population": 557,
           "is_capital": false
         },
         {
-          "name": "06 - Carvalhos",
+          "name": "006",
           "x": 24,
           "y": -60,
-          "population": 241,
+          "population": 503,
           "is_capital": false
         },
         {
-          "name": "Village 8",
+          "name": "007",
           "x": 14,
           "y": -68,
-          "population": 40,
+          "population": 214,
+          "is_capital": false
+        },
+        {
+          "name": "Village 9",
+          "x": 24,
+          "y": -61,
+          "population": 2,
           "is_capital": false
         }
       ]
@@ -1297,7 +1304,7 @@
       "name": "valbananaaa",
       "alliance": null,
       "tribe": "Romans",
-      "population": 4782,
+      "population": 4786,
       "villages": [
         {
           "name": "04 Der weiß-rote Süden",
@@ -1427,7 +1434,7 @@
       "name": "skapy",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 4078,
+      "population": 4080,
       "villages": [
         {
           "name": "001",
@@ -1789,7 +1796,7 @@
       "name": "Jaguar",
       "alliance": "One Piece",
       "tribe": "Romans",
-      "population": 3807,
+      "population": 3812,
       "villages": [
         {
           "name": "Bolek i Lolek",
@@ -2028,7 +2035,7 @@
       "name": "M4LDITO",
       "alliance": "公敵",
       "tribe": "Romans",
-      "population": 3417,
+      "population": 3419,
       "villages": [
         {
           "name": "01] M.",
@@ -2195,7 +2202,7 @@
       "name": "3DName",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 3254,
+      "population": 3258,
       "villages": [
         {
           "name": "A02",
@@ -2633,7 +2640,7 @@
       "name": "sog",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 2266,
+      "population": 2270,
       "villages": [
         {
           "name": "00Hyperion",
@@ -2684,7 +2691,7 @@
       "name": "yagler",
       "alliance": null,
       "tribe": "Romans",
-      "population": 2222,
+      "population": 2226,
       "villages": [
         {
           "name": "Malazgirt",
@@ -2795,7 +2802,7 @@
       "name": "fideline",
       "alliance": null,
       "tribe": "Romans",
-      "population": 1800,
+      "population": 1801,
       "villages": [
         {
           "name": "FidelineRena",
