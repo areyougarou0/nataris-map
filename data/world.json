@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_successful_scan_utc": "2026-12-06T03:52:30Z",
+  "last_successful_scan_utc": "2026-12-06T04:13:30Z",
   "players": [
     {
       "id": 315,
       "name": "EVIL",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 15808,
+      "population": 15823,
       "villages": [
         {
           "name": "x03. 무신론 사회",
@@ -398,7 +398,7 @@
       "name": "Massaro",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 9924,
+      "population": 9938,
       "villages": [
         {
           "name": "Aprozi",
@@ -684,7 +684,7 @@
       "name": "MassEffect",
       "alliance": "No Balls",
       "tribe": "Teutons",
-      "population": 8764,
+      "population": 8775,
       "villages": [
         {
           "name": "[00] MassEffect",
@@ -784,7 +784,7 @@
       "name": "Outsider",
       "alliance": "No Balls",
       "tribe": "Teutons",
-      "population": 8355,
+      "population": 8357,
       "villages": [
         {
           "name": "a1",
@@ -1214,7 +1214,7 @@
       "name": "DRACULA",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 6661,
+      "population": 6663,
       "villages": [
         {
           "name": "01",
@@ -1465,7 +1465,7 @@
       "name": "valbananaaa",
       "alliance": null,
       "tribe": "Romans",
-      "population": 5938,
+      "population": 5945,
       "villages": [
         {
           "name": "04 Der weiß-rote Süden",
@@ -1537,7 +1537,7 @@
       "name": "nikru",
       "alliance": "BC",
       "tribe": "Romans",
-      "population": 5807,
+      "population": 5811,
       "villages": [
         {
           "name": "00",
@@ -1746,7 +1746,7 @@
       "name": "Don",
       "alliance": "BC",
       "tribe": "Teutons",
-      "population": 4856,
+      "population": 4859,
       "villages": [
         {
           "name": "Hidden Leaf",
@@ -2013,7 +2013,7 @@
       "name": "Zabant",
       "alliance": "No Balls",
       "tribe": "Gauls",
-      "population": 4340,
+      "population": 4350,
       "villages": [
         {
           "name": "{00}",
@@ -2078,7 +2078,7 @@
       "name": "Jaguar",
       "alliance": "One Piece",
       "tribe": "Romans",
-      "population": 4249,
+      "population": 4250,
       "villages": [
         {
           "name": "Bolek i Lolek",
@@ -2266,7 +2266,7 @@
       "name": "M4LDITO",
       "alliance": "公敵",
       "tribe": "Romans",
-      "population": 3892,
+      "population": 3896,
       "villages": [
         {
           "name": "01] M.",
@@ -2454,7 +2454,7 @@
       "name": "patriot",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 3802,
+      "population": 3808,
       "villages": [
         {
           "name": "perse",
@@ -2642,7 +2642,7 @@
       "name": "Testing",
       "alliance": "Medal Collector",
       "tribe": "Romans",
-      "population": 3258,
+      "population": 3260,
       "villages": [
         {
           "name": "The Prodigy™",
@@ -3029,7 +3029,7 @@
       "name": "Ollay",
       "alliance": "Clean Livin'",
       "tribe": "Gauls",
-      "population": 2053,
+      "population": 2062,
       "villages": [
         {
           "name": "Village 2",
@@ -3066,7 +3066,7 @@
       "name": "Conspiracy",
       "alliance": "Medal Collector",
       "tribe": "Romans",
-      "population": 1988,
+      "population": 1989,
       "villages": [
         {
           "name": "New World Order",
@@ -3369,7 +3369,7 @@
       "name": "ch3cking",
       "alliance": null,
       "tribe": "Gauls",
-      "population": 1373,
+      "population": 1378,
       "villages": [
         {
           "name": "ch3cking's Village",
@@ -5351,6 +5351,22 @@
           "name": "SOB's Village",
           "x": 14,
           "y": 78,
+          "population": 2,
+          "is_capital": true
+        }
+      ]
+    },
+    {
+      "id": 507,
+      "name": "Bree",
+      "alliance": null,
+      "tribe": "Gauls",
+      "population": 2,
+      "villages": [
+        {
+          "name": "Bree's Village",
+          "x": -58,
+          "y": -50,
           "population": 2,
           "is_capital": true
         }
