@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_successful_scan_utc": "2026-12-07T03:02:37Z",
+  "last_successful_scan_utc": "2026-12-07T03:44:29Z",
   "players": [
     {
       "id": 315,
       "name": "EVIL",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 16431,
+      "population": 16534,
       "villages": [
         {
           "name": "x03. 무신론 사회",
@@ -419,7 +419,7 @@
       "name": "Massaro",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 10561,
+      "population": 10564,
       "villages": [
         {
           "name": "Aprozi",
@@ -733,7 +733,7 @@
       "name": "MassEffect",
       "alliance": "No Balls",
       "tribe": "Teutons",
-      "population": 9311,
+      "population": 9313,
       "villages": [
         {
           "name": "[00] MassEffect",
@@ -1205,7 +1205,7 @@
       "name": "Flo",
       "alliance": "BC",
       "tribe": "Romans",
-      "population": 7180,
+      "population": 7188,
       "villages": [
         {
           "name": "Flo's Village 3",
@@ -1298,7 +1298,7 @@
       "name": "Krauly",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 6925,
+      "population": 6927,
       "villages": [
         {
           "name": "[02] Krauly",
@@ -1384,7 +1384,7 @@
       "name": "DRACULA",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 6835,
+      "population": 6870,
       "villages": [
         {
           "name": "01",
@@ -1635,7 +1635,7 @@
       "name": "valbananaaa",
       "alliance": "SUD",
       "tribe": "Romans",
-      "population": 6389,
+      "population": 6396,
       "villages": [
         {
           "name": "04 Der weiß-rote Süden",
@@ -1714,7 +1714,7 @@
       "name": "Pudin Pokka",
       "alliance": "Medal Collector",
       "tribe": "Teutons",
-      "population": 5869,
+      "population": 6042,
       "villages": [
         {
           "name": "2",
@@ -1858,7 +1858,7 @@
       "name": "Sese",
       "alliance": "BC",
       "tribe": "Teutons",
-      "population": 5187,
+      "population": 5193,
       "villages": [
         {
           "name": "02-Best Clan",
@@ -2067,7 +2067,7 @@
       "name": "Ekaterina",
       "alliance": "No Balls",
       "tribe": "Gauls",
-      "population": 4539,
+      "population": 4542,
       "villages": [
         {
           "name": "01 Enigma",
@@ -2320,7 +2320,7 @@
       "name": "tutulache",
       "alliance": "No Balls",
       "tribe": "Teutons",
-      "population": 4263,
+      "population": 4282,
       "villages": [
         {
           "name": "sat 02",
@@ -2453,11 +2453,69 @@
       ]
     },
     {
+      "id": 333,
+      "name": "M4LDITO",
+      "alliance": "公敵",
+      "tribe": "Romans",
+      "population": 4043,
+      "villages": [
+        {
+          "name": "01] M.",
+          "x": 27,
+          "y": 21,
+          "population": 1128,
+          "is_capital": true
+        },
+        {
+          "name": "00] M.",
+          "x": 26,
+          "y": 10,
+          "population": 720,
+          "is_capital": false
+        },
+        {
+          "name": "02] M.",
+          "x": 28,
+          "y": 21,
+          "population": 916,
+          "is_capital": false
+        },
+        {
+          "name": "03] M.",
+          "x": 27,
+          "y": 20,
+          "population": 494,
+          "is_capital": false
+        },
+        {
+          "name": "04] M.",
+          "x": 68,
+          "y": -163,
+          "population": 176,
+          "is_capital": false
+        },
+        {
+          "name": "05] M.",
+          "x": 28,
+          "y": 22,
+          "population": 11,
+          "is_capital": false
+        },
+        {
+          "name": "06] M.",
+          "x": 26,
+          "y": 21,
+          "population": 11,
+          "is_capital": false
+        }
+      ]
+    },
+    {
       "id": 318,
       "name": "3DName",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 4012,
+      "population": 4017,
       "villages": [
         {
           "name": "A02",
@@ -2522,7 +2580,7 @@
       "name": "DUSINKA",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 3976,
+      "population": 3977,
       "villages": [
         {
           "name": "01 Tears in heaven",
@@ -2583,69 +2641,11 @@
       ]
     },
     {
-      "id": 333,
-      "name": "M4LDITO",
-      "alliance": "公敵",
-      "tribe": "Romans",
-      "population": 3957,
-      "villages": [
-        {
-          "name": "01] M.",
-          "x": 27,
-          "y": 21,
-          "population": 1128,
-          "is_capital": true
-        },
-        {
-          "name": "00] M.",
-          "x": 26,
-          "y": 10,
-          "population": 720,
-          "is_capital": false
-        },
-        {
-          "name": "02] M.",
-          "x": 28,
-          "y": 21,
-          "population": 916,
-          "is_capital": false
-        },
-        {
-          "name": "03] M.",
-          "x": 27,
-          "y": 20,
-          "population": 494,
-          "is_capital": false
-        },
-        {
-          "name": "04] M.",
-          "x": 68,
-          "y": -163,
-          "population": 176,
-          "is_capital": false
-        },
-        {
-          "name": "05] M.",
-          "x": 28,
-          "y": 22,
-          "population": 11,
-          "is_capital": false
-        },
-        {
-          "name": "06] M.",
-          "x": 26,
-          "y": 21,
-          "population": 11,
-          "is_capital": false
-        }
-      ]
-    },
-    {
       "id": 357,
       "name": "Koordine",
       "alliance": "NT",
       "tribe": "Gauls",
-      "population": 3823,
+      "population": 3827,
       "villages": [
         {
           "name": "Eridai",
@@ -2710,7 +2710,7 @@
       "name": "Bibi",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 3624,
+      "population": 3626,
       "villages": [
         {
           "name": "Bibi 2",
@@ -2768,7 +2768,7 @@
       "name": "Castro",
       "alliance": "BC",
       "tribe": "Romans",
-      "population": 3318,
+      "population": 3320,
       "villages": [
         {
           "name": "01. Cuba",
@@ -2884,7 +2884,7 @@
       "name": "sog",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 3275,
+      "population": 3278,
       "villages": [
         {
           "name": "00Hyperion",
@@ -2993,7 +2993,7 @@
       "name": "geta",
       "alliance": "No Balls",
       "tribe": "Gauls",
-      "population": 3035,
+      "population": 3056,
       "villages": [
         {
           "name": "Village 2",
@@ -3058,7 +3058,7 @@
       "name": "liv",
       "alliance": "No Balls",
       "tribe": "Gauls",
-      "population": 3003,
+      "population": 3010,
       "villages": [
         {
           "name": "0a",
@@ -3234,7 +3234,7 @@
       "name": "fideline",
       "alliance": null,
       "tribe": "Romans",
-      "population": 2104,
+      "population": 2105,
       "villages": [
         {
           "name": "FidelineRena",
@@ -3389,7 +3389,7 @@
       "name": "Bjorn Ironside",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 1900,
+      "population": 1903,
       "villages": [
         {
           "name": "4.0 Ragnarök",
@@ -3551,7 +3551,7 @@
       "name": "ch3cking",
       "alliance": null,
       "tribe": "Gauls",
-      "population": 1481,
+      "population": 1486,
       "villages": [
         {
           "name": "ch3cking's Village",
@@ -3588,7 +3588,7 @@
       "name": "Oana",
       "alliance": "BC",
       "tribe": "Romans",
-      "population": 1476,
+      "population": 1477,
       "villages": [
         {
           "name": "02-Oana",
@@ -3775,7 +3775,7 @@
       "name": "PLi!SsKeNn",
       "alliance": null,
       "tribe": "Gauls",
-      "population": 1091,
+      "population": 1092,
       "villages": [
         {
           "name": "PLi!SsKeNn 00",
@@ -3828,7 +3828,7 @@
       "name": "Bobbie",
       "alliance": null,
       "tribe": "Teutons",
-      "population": 1018,
+      "population": 1020,
       "villages": [
         {
           "name": "punter",
