@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_successful_scan_utc": "2026-12-08T01:23:52Z",
+  "last_successful_scan_utc": "2026-12-08T02:00:10Z",
   "players": [
     {
       "id": 315,
@@ -170,7 +170,7 @@
       "name": "DreamTeam",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 13716,
+      "population": 13726,
       "villages": [
         {
           "name": "[01] Team",
@@ -661,7 +661,7 @@
       "name": "TaiFck",
       "alliance": "No Balls",
       "tribe": "Teutons",
-      "population": 10139,
+      "population": 10141,
       "villages": [
         {
           "name": "Village 2",
@@ -782,7 +782,7 @@
       "name": "MassEffect",
       "alliance": "No Balls",
       "tribe": "Teutons",
-      "population": 9593,
+      "population": 9597,
       "villages": [
         {
           "name": "[00] MassEffect",
@@ -975,7 +975,7 @@
       "name": "Gates",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 8948,
+      "population": 8956,
       "villages": [
         {
           "name": "公敵",
@@ -1354,7 +1354,7 @@
       "name": "hazzard",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 7644,
+      "population": 7647,
       "villages": [
         {
           "name": "001 hazzard",
@@ -1454,7 +1454,7 @@
       "name": "Tyr",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 7420,
+      "population": 7504,
       "villages": [
         {
           "name": "001",
@@ -1633,7 +1633,7 @@
       "name": "nikru",
       "alliance": "BC",
       "tribe": "Romans",
-      "population": 7060,
+      "population": 7062,
       "villages": [
         {
           "name": "00",
@@ -1719,7 +1719,7 @@
       "name": "valbananaaa",
       "alliance": "SUD",
       "tribe": "Romans",
-      "population": 6771,
+      "population": 6793,
       "villages": [
         {
           "name": "04 Der weiß-rote Süden",
@@ -2086,7 +2086,7 @@
       "name": "skapy",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 5070,
+      "population": 5072,
       "villages": [
         {
           "name": "000",
@@ -2223,7 +2223,7 @@
       "name": "Ekaterina",
       "alliance": "No Balls",
       "tribe": "Gauls",
-      "population": 4727,
+      "population": 4729,
       "villages": [
         {
           "name": "01 Enigma",
@@ -2295,7 +2295,7 @@
       "name": "M4LDITO",
       "alliance": "公敵",
       "tribe": "Romans",
-      "population": 4646,
+      "population": 4656,
       "villages": [
         {
           "name": "01] M.",
@@ -2425,7 +2425,7 @@
       "name": "tutulache",
       "alliance": "No Balls",
       "tribe": "Teutons",
-      "population": 4564,
+      "population": 4575,
       "villages": [
         {
           "name": "sat 02",
@@ -2504,7 +2504,7 @@
       "name": "Jaguar",
       "alliance": "One Piece",
       "tribe": "Romans",
-      "population": 4558,
+      "population": 4569,
       "villages": [
         {
           "name": "Bolek i Lolek",
@@ -3089,7 +3089,7 @@
       "name": "geta",
       "alliance": "No Balls",
       "tribe": "Gauls",
-      "population": 3281,
+      "population": 3299,
       "villages": [
         {
           "name": "Village 2",
@@ -3337,7 +3337,7 @@
       "name": "Ollay",
       "alliance": "Clean Livin'",
       "tribe": "Gauls",
-      "population": 2339,
+      "population": 2367,
       "villages": [
         {
           "name": "Village 2",
@@ -3455,7 +3455,7 @@
       "name": "fideline",
       "alliance": null,
       "tribe": "Romans",
-      "population": 2209,
+      "population": 2215,
       "villages": [
         {
           "name": "FidelineRena",
@@ -3476,6 +3476,50 @@
           "x": 6,
           "y": 8,
           "population": 6,
+          "is_capital": false
+        }
+      ]
+    },
+    {
+      "id": 440,
+      "name": "Conspiracy",
+      "alliance": "Medal Collector",
+      "tribe": "Romans",
+      "population": 2157,
+      "villages": [
+        {
+          "name": "New World Order",
+          "x": 195,
+          "y": 184,
+          "population": 718,
+          "is_capital": true
+        },
+        {
+          "name": "Annunaki®",
+          "x": -14,
+          "y": 48,
+          "population": 523,
+          "is_capital": false
+        },
+        {
+          "name": "Project Bluebeam",
+          "x": 195,
+          "y": 183,
+          "population": 216,
+          "is_capital": false
+        },
+        {
+          "name": "Adrenochrome",
+          "x": 195,
+          "y": 185,
+          "population": 62,
+          "is_capital": false
+        },
+        {
+          "name": "Village 5",
+          "x": 196,
+          "y": 184,
+          "population": 43,
           "is_capital": false
         }
       ]
@@ -3527,50 +3571,6 @@
           "x": 116,
           "y": -112,
           "population": 2,
-          "is_capital": false
-        }
-      ]
-    },
-    {
-      "id": 440,
-      "name": "Conspiracy",
-      "alliance": "Medal Collector",
-      "tribe": "Romans",
-      "population": 2156,
-      "villages": [
-        {
-          "name": "New World Order",
-          "x": 195,
-          "y": 184,
-          "population": 718,
-          "is_capital": true
-        },
-        {
-          "name": "Annunaki®",
-          "x": -14,
-          "y": 48,
-          "population": 523,
-          "is_capital": false
-        },
-        {
-          "name": "Project Bluebeam",
-          "x": 195,
-          "y": 183,
-          "population": 216,
-          "is_capital": false
-        },
-        {
-          "name": "Adrenochrome",
-          "x": 195,
-          "y": 185,
-          "population": 62,
-          "is_capital": false
-        },
-        {
-          "name": "Village 5",
-          "x": 196,
-          "y": 184,
-          "population": 43,
           "is_capital": false
         }
       ]
@@ -3698,7 +3698,7 @@
       "name": "ch3cking",
       "alliance": null,
       "tribe": "Gauls",
-      "population": 1601,
+      "population": 1604,
       "villages": [
         {
           "name": "ch3cking's Village",
@@ -3929,7 +3929,7 @@
       "name": "PLi!SsKeNn",
       "alliance": null,
       "tribe": "Gauls",
-      "population": 1117,
+      "population": 1119,
       "villages": [
         {
           "name": "PLi!SsKeNn 00",
@@ -3952,7 +3952,7 @@
       "name": "Bobbie",
       "alliance": null,
       "tribe": "Teutons",
-      "population": 1077,
+      "population": 1079,
       "villages": [
         {
           "name": "punter",
