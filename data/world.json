@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_successful_scan_utc": "2026-12-09T04:05:30Z",
+  "last_successful_scan_utc": "2026-12-09T11:22:29Z",
   "players": [
     {
       "id": 315,
       "name": "EVIL",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 20638,
+      "population": 20957,
       "villages": [
         {
           "name": "x03. 무신론 사회",
@@ -17,10 +17,17 @@
           "is_capital": true
         },
         {
+          "name": "Zabant",
+          "x": -26,
+          "y": -8,
+          "population": 312,
+          "is_capital": false
+        },
+        {
           "name": "x00. ЗЛАЯ КОРПОРАЦИЯ",
           "x": 0,
           "y": -28,
-          "population": 1043,
+          "population": 1067,
           "is_capital": false
         },
         {
@@ -34,7 +41,7 @@
           "name": "x02. انتحار اجتماعي",
           "x": -53,
           "y": -160,
-          "population": 897,
+          "population": 908,
           "is_capital": false
         },
         {
@@ -146,28 +153,35 @@
           "name": "x19. 𐌼𐌰𐌿𐍂𐌸𐍂",
           "x": 71,
           "y": -166,
-          "population": 788,
+          "population": 790,
           "is_capital": false
         },
         {
           "name": "x20. ᚾᛁᚦ",
           "x": 67,
           "y": -164,
-          "population": 777,
+          "population": 793,
           "is_capital": false
         },
         {
           "name": "x21. ⠞⠕⠗⠞⠥⠗⠑",
           "x": 67,
           "y": -165,
-          "population": 730,
+          "population": 748,
           "is_capital": false
         },
         {
-          "name": "Village 23",
+          "name": "x22. 𐤇𐤓𐤌",
           "x": 67,
           "y": -166,
-          "population": 406,
+          "population": 586,
+          "is_capital": false
+        },
+        {
+          "name": "Village 25",
+          "x": 71,
+          "y": -162,
+          "population": 6,
           "is_capital": false
         }
       ]
@@ -177,7 +191,7 @@
       "name": "DreamTeam",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 13929,
+      "population": 14356,
       "villages": [
         {
           "name": "[01] Team",
@@ -190,14 +204,14 @@
           "name": "[00] We Da Dream",
           "x": 4,
           "y": -8,
-          "population": 841,
+          "population": 849,
           "is_capital": false
         },
         {
           "name": "[02] Gimli",
           "x": 26,
           "y": -39,
-          "population": 1085,
+          "population": 1109,
           "is_capital": false
         },
         {
@@ -211,105 +225,112 @@
           "name": "[04] Aragorn",
           "x": 43,
           "y": -37,
-          "population": 697,
+          "population": 713,
           "is_capital": false
         },
         {
           "name": "[05] Frodo",
           "x": 43,
           "y": -29,
-          "population": 684,
+          "population": 724,
           "is_capital": false
         },
         {
           "name": "[06] Sam",
           "x": 31,
           "y": -42,
-          "population": 659,
+          "population": 665,
           "is_capital": false
         },
         {
           "name": "[07] Pippin",
           "x": -7,
           "y": -44,
-          "population": 719,
+          "population": 760,
           "is_capital": false
         },
         {
           "name": "[08] Merry",
           "x": 20,
           "y": -46,
-          "population": 796,
+          "population": 819,
           "is_capital": false
         },
         {
           "name": "[09] Bilbo",
           "x": 14,
           "y": -42,
-          "population": 692,
+          "population": 744,
           "is_capital": false
         },
         {
           "name": "[10] Gandalf",
           "x": 18,
           "y": -27,
-          "population": 751,
+          "population": 783,
           "is_capital": false
         },
         {
           "name": "[11] Boromir",
           "x": 27,
           "y": -40,
-          "population": 724,
+          "population": 730,
           "is_capital": false
         },
         {
           "name": "[12] Faramir",
           "x": 31,
           "y": -41,
-          "population": 757,
+          "population": 852,
+          "is_capital": false
+        },
+        {
+          "name": "Village 8",
+          "x": 142,
+          "y": 86,
+          "population": 410,
           "is_capital": false
         },
         {
           "name": "[13] Smeagól",
           "x": 31,
           "y": -49,
-          "population": 668,
+          "population": 749,
           "is_capital": false
         },
         {
           "name": "[14] Déagol",
           "x": 40,
           "y": -46,
-          "population": 682,
+          "population": 820,
           "is_capital": false
         },
         {
           "name": "[15] Sauron",
           "x": 44,
           "y": -40,
-          "population": 570,
+          "population": 621,
           "is_capital": false
         },
         {
           "name": "[16] Saruman",
           "x": 19,
           "y": -42,
-          "population": 612,
+          "population": 694,
           "is_capital": false
         },
         {
           "name": "[17] Elendil",
           "x": 44,
           "y": -41,
-          "population": 15,
+          "population": 230,
           "is_capital": false
         },
         {
           "name": "[18] Elrond",
           "x": 16,
           "y": -38,
-          "population": 15,
+          "population": 268,
           "is_capital": false
         }
       ]
@@ -319,7 +340,7 @@
       "name": "Acelasieu",
       "alliance": "Sud",
       "tribe": "Gauls",
-      "population": 13870,
+      "population": 14193,
       "villages": [
         {
           "name": "0.0.0",
@@ -440,7 +461,7 @@
       "name": "Zeon",
       "alliance": "BC",
       "tribe": "Teutons",
-      "population": 11723,
+      "population": 12427,
       "villages": [
         {
           "name": "01 Zeon",
@@ -582,7 +603,7 @@
       "name": "Massaro",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 11714,
+      "population": 11856,
       "villages": [
         {
           "name": "Aprozi",
@@ -696,7 +717,7 @@
       "name": "MassEffect",
       "alliance": "No Balls",
       "tribe": "Teutons",
-      "population": 10697,
+      "population": 10844,
       "villages": [
         {
           "name": "[00] MassEffect",
@@ -810,7 +831,7 @@
       "name": "TaiFck",
       "alliance": "No Balls",
       "tribe": "Teutons",
-      "population": 10395,
+      "population": 10413,
       "villages": [
         {
           "name": "Village 2",
@@ -938,7 +959,7 @@
       "name": "Outsider",
       "alliance": "No Balls",
       "tribe": "Teutons",
-      "population": 9661,
+      "population": 9767,
       "villages": [
         {
           "name": "a1",
@@ -1031,27 +1052,27 @@
       "name": "Gates",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 9377,
+      "population": 9503,
       "villages": [
         {
           "name": "公敵",
           "x": 36,
           "y": -63,
-          "population": 984,
+          "population": 1001,
           "is_capital": true
         },
         {
           "name": "001",
           "x": 24,
           "y": -6,
-          "population": 987,
+          "population": 1005,
           "is_capital": false
         },
         {
           "name": "003",
           "x": 39,
           "y": -58,
-          "population": 970,
+          "population": 1021,
           "is_capital": false
         },
         {
@@ -1065,56 +1086,63 @@
           "name": "005",
           "x": 36,
           "y": -64,
-          "population": 772,
+          "population": 803,
           "is_capital": false
         },
         {
           "name": "006",
           "x": 35,
           "y": -65,
-          "population": 753,
+          "population": 789,
           "is_capital": false
         },
         {
           "name": "007",
           "x": 40,
           "y": -68,
-          "population": 571,
+          "population": 635,
           "is_capital": false
         },
         {
           "name": "008",
           "x": 40,
           "y": -73,
-          "population": 489,
+          "population": 560,
           "is_capital": false
         },
         {
-          "name": "0055",
+          "name": "009",
           "x": 33,
           "y": -62,
-          "population": 561,
+          "population": 660,
           "is_capital": false
         },
         {
-          "name": "0066",
+          "name": "0010",
           "x": 35,
           "y": -61,
-          "population": 330,
+          "population": 568,
           "is_capital": false
         },
         {
           "name": "0011",
           "x": 2,
           "y": -14,
-          "population": 651,
+          "population": 751,
           "is_capital": false
         },
         {
-          "name": "099",
+          "name": "0012",
           "x": 143,
           "y": -56,
-          "population": 616,
+          "population": 865,
+          "is_capital": false
+        },
+        {
+          "name": "Village 13",
+          "x": 143,
+          "y": -57,
+          "population": 68,
           "is_capital": false
         }
       ]
@@ -1124,7 +1152,7 @@
       "name": "coffee",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 9012,
+      "population": 8993,
       "villages": [
         {
           "name": "Juhla Mokka",
@@ -1220,111 +1248,11 @@
       ]
     },
     {
-      "id": 355,
-      "name": "DRACULA",
-      "alliance": "公敵",
-      "tribe": "Teutons",
-      "population": 8807,
-      "villages": [
-        {
-          "name": "01",
-          "x": 138,
-          "y": -130,
-          "population": 1101,
-          "is_capital": true
-        },
-        {
-          "name": "00",
-          "x": 10,
-          "y": -22,
-          "population": 809,
-          "is_capital": false
-        },
-        {
-          "name": "02",
-          "x": 127,
-          "y": -135,
-          "population": 683,
-          "is_capital": false
-        },
-        {
-          "name": "03",
-          "x": 138,
-          "y": -129,
-          "population": 793,
-          "is_capital": false
-        },
-        {
-          "name": "04",
-          "x": 138,
-          "y": -128,
-          "population": 815,
-          "is_capital": false
-        },
-        {
-          "name": "05",
-          "x": 139,
-          "y": -129,
-          "population": 801,
-          "is_capital": false
-        },
-        {
-          "name": "06",
-          "x": 67,
-          "y": -163,
-          "population": 835,
-          "is_capital": false
-        },
-        {
-          "name": "07",
-          "x": 137,
-          "y": -129,
-          "population": 735,
-          "is_capital": false
-        },
-        {
-          "name": "08",
-          "x": 137,
-          "y": -128,
-          "population": 655,
-          "is_capital": false
-        },
-        {
-          "name": "09",
-          "x": 137,
-          "y": -130,
-          "population": 621,
-          "is_capital": false
-        },
-        {
-          "name": "10",
-          "x": 139,
-          "y": -132,
-          "population": 552,
-          "is_capital": false
-        },
-        {
-          "name": "Village 12",
-          "x": 137,
-          "y": -131,
-          "population": 235,
-          "is_capital": false
-        },
-        {
-          "name": "Village 13",
-          "x": 138,
-          "y": -132,
-          "population": 2,
-          "is_capital": false
-        }
-      ]
-    },
-    {
       "id": 320,
       "name": "Flo",
       "alliance": "BC",
       "tribe": "Romans",
-      "population": 8534,
+      "population": 8928,
       "villages": [
         {
           "name": "Flo's Village 3",
@@ -1427,17 +1355,210 @@
       ]
     },
     {
+      "id": 355,
+      "name": "DRACULA",
+      "alliance": "公敵",
+      "tribe": "Teutons",
+      "population": 8862,
+      "villages": [
+        {
+          "name": "01",
+          "x": 138,
+          "y": -130,
+          "population": 1101,
+          "is_capital": true
+        },
+        {
+          "name": "00",
+          "x": 10,
+          "y": -22,
+          "population": 809,
+          "is_capital": false
+        },
+        {
+          "name": "02",
+          "x": 127,
+          "y": -135,
+          "population": 683,
+          "is_capital": false
+        },
+        {
+          "name": "03",
+          "x": 138,
+          "y": -129,
+          "population": 793,
+          "is_capital": false
+        },
+        {
+          "name": "04",
+          "x": 138,
+          "y": -128,
+          "population": 815,
+          "is_capital": false
+        },
+        {
+          "name": "05",
+          "x": 139,
+          "y": -129,
+          "population": 801,
+          "is_capital": false
+        },
+        {
+          "name": "06",
+          "x": 67,
+          "y": -163,
+          "population": 835,
+          "is_capital": false
+        },
+        {
+          "name": "07",
+          "x": 137,
+          "y": -129,
+          "population": 735,
+          "is_capital": false
+        },
+        {
+          "name": "08",
+          "x": 137,
+          "y": -128,
+          "population": 655,
+          "is_capital": false
+        },
+        {
+          "name": "09",
+          "x": 137,
+          "y": -130,
+          "population": 621,
+          "is_capital": false
+        },
+        {
+          "name": "10",
+          "x": 139,
+          "y": -132,
+          "population": 552,
+          "is_capital": false
+        },
+        {
+          "name": "Village 12",
+          "x": 137,
+          "y": -131,
+          "population": 235,
+          "is_capital": false
+        },
+        {
+          "name": "Village 13",
+          "x": 138,
+          "y": -132,
+          "population": 2,
+          "is_capital": false
+        }
+      ]
+    },
+    {
+      "id": 458,
+      "name": "Tyr",
+      "alliance": "公敵",
+      "tribe": "Gauls",
+      "population": 8379,
+      "villages": [
+        {
+          "name": "001",
+          "x": 23,
+          "y": -60,
+          "population": 1117,
+          "is_capital": true
+        },
+        {
+          "name": "000",
+          "x": 24,
+          "y": -40,
+          "population": 929,
+          "is_capital": false
+        },
+        {
+          "name": "002",
+          "x": 24,
+          "y": -62,
+          "population": 810,
+          "is_capital": false
+        },
+        {
+          "name": "003",
+          "x": 21,
+          "y": -67,
+          "population": 661,
+          "is_capital": false
+        },
+        {
+          "name": "004",
+          "x": 23,
+          "y": -68,
+          "population": 723,
+          "is_capital": false
+        },
+        {
+          "name": "005",
+          "x": 24,
+          "y": -56,
+          "population": 709,
+          "is_capital": false
+        },
+        {
+          "name": "006",
+          "x": 24,
+          "y": -60,
+          "population": 764,
+          "is_capital": false
+        },
+        {
+          "name": "007",
+          "x": 14,
+          "y": -68,
+          "population": 684,
+          "is_capital": false
+        },
+        {
+          "name": "008",
+          "x": 24,
+          "y": -61,
+          "population": 700,
+          "is_capital": false
+        },
+        {
+          "name": "009",
+          "x": 25,
+          "y": -61,
+          "population": 714,
+          "is_capital": false
+        },
+        {
+          "name": "010",
+          "x": 25,
+          "y": -60,
+          "population": 510,
+          "is_capital": false
+        },
+        {
+          "name": "011",
+          "x": 15,
+          "y": -49,
+          "population": 58,
+          "is_capital": false
+        }
+      ]
+    },
+    {
       "id": 351,
       "name": "hazzard",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 8220,
+      "population": 8376,
       "villages": [
         {
           "name": "001 hazzard",
           "x": -4,
           "y": 153,
-          "population": 996,
+          "population": 1041,
           "is_capital": true
         },
         {
@@ -1451,14 +1572,14 @@
           "name": "002 hazzard",
           "x": -3,
           "y": 148,
-          "population": 942,
+          "population": 945,
           "is_capital": false
         },
         {
           "name": "Village 4",
           "x": -3,
           "y": 153,
-          "population": 721,
+          "population": 725,
           "is_capital": false
         },
         {
@@ -1493,121 +1614,128 @@
           "name": "Village 9",
           "x": -2,
           "y": 153,
-          "population": 606,
+          "population": 650,
           "is_capital": false
         },
         {
           "name": "Village 10",
           "x": -8,
           "y": 157,
-          "population": 438,
+          "population": 500,
           "is_capital": false
         },
         {
           "name": "Village 11",
           "x": -12,
           "y": 160,
-          "population": 417,
+          "population": 504,
           "is_capital": false
         },
         {
           "name": "Village 12",
           "x": -4,
           "y": 154,
-          "population": 89,
+          "population": 419,
           "is_capital": false
         },
         {
           "name": "Village 13",
           "x": -4,
           "y": 152,
-          "population": 2,
+          "population": 327,
+          "is_capital": false
+        },
+        {
+          "name": "Village 14",
+          "x": -3,
+          "y": 152,
+          "population": 8,
           "is_capital": false
         }
       ]
     },
     {
-      "id": 458,
-      "name": "Tyr",
-      "alliance": "公敵",
-      "tribe": "Gauls",
-      "population": 8207,
+      "id": 470,
+      "name": "nikru",
+      "alliance": "BC",
+      "tribe": "Romans",
+      "population": 7594,
       "villages": [
         {
-          "name": "001",
-          "x": 23,
-          "y": -60,
-          "population": 1059,
+          "name": "00",
+          "x": -33,
+          "y": 156,
+          "population": 979,
           "is_capital": true
         },
         {
-          "name": "000",
-          "x": 24,
-          "y": -40,
+          "name": "pilalla",
+          "x": -26,
+          "y": 54,
+          "population": 1127,
+          "is_capital": false
+        },
+        {
+          "name": "01",
+          "x": -32,
+          "y": 156,
+          "population": 1040,
+          "is_capital": false
+        },
+        {
+          "name": "02",
+          "x": -32,
+          "y": 155,
           "population": 703,
           "is_capital": false
         },
         {
-          "name": "002",
-          "x": 24,
-          "y": -62,
-          "population": 788,
+          "name": "03",
+          "x": -33,
+          "y": 155,
+          "population": 663,
           "is_capital": false
         },
         {
-          "name": "003",
-          "x": 21,
-          "y": -67,
-          "population": 603,
+          "name": "04",
+          "x": -32,
+          "y": 159,
+          "population": 298,
           "is_capital": false
         },
         {
-          "name": "004",
-          "x": 23,
-          "y": -68,
-          "population": 679,
+          "name": "05",
+          "x": -32,
+          "y": 158,
+          "population": 504,
           "is_capital": false
         },
         {
-          "name": "005",
-          "x": 24,
-          "y": -56,
-          "population": 618,
+          "name": "06",
+          "x": 0,
+          "y": 182,
+          "population": 760,
           "is_capital": false
         },
         {
-          "name": "006",
-          "x": 24,
-          "y": -60,
-          "population": 670,
+          "name": "07",
+          "x": 0,
+          "y": 181,
+          "population": 367,
           "is_capital": false
         },
         {
-          "name": "007",
-          "x": 14,
-          "y": -68,
-          "population": 558,
+          "name": "08",
+          "x": 27,
+          "y": 180,
+          "population": 181,
           "is_capital": false
         },
         {
-          "name": "008",
-          "x": 24,
-          "y": -61,
-          "population": 426,
-          "is_capital": false
-        },
-        {
-          "name": "009",
-          "x": 25,
-          "y": -61,
-          "population": 188,
-          "is_capital": false
-        },
-        {
-          "name": "010",
-          "x": 25,
-          "y": -60,
-          "population": 4,
+          "name": "09",
+          "x": 28,
+          "y": 180,
+          "population": 14,
           "is_capital": false
         }
       ]
@@ -1617,7 +1745,7 @@
       "name": "Krauly",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 7520,
+      "population": 7522,
       "villages": [
         {
           "name": "[02] Krauly",
@@ -1706,97 +1834,11 @@
       ]
     },
     {
-      "id": 470,
-      "name": "nikru",
-      "alliance": "BC",
-      "tribe": "Romans",
-      "population": 7513,
-      "villages": [
-        {
-          "name": "00",
-          "x": -33,
-          "y": 156,
-          "population": 979,
-          "is_capital": true
-        },
-        {
-          "name": "pilalla",
-          "x": -26,
-          "y": 54,
-          "population": 1127,
-          "is_capital": false
-        },
-        {
-          "name": "01",
-          "x": -32,
-          "y": 156,
-          "population": 1040,
-          "is_capital": false
-        },
-        {
-          "name": "02",
-          "x": -32,
-          "y": 155,
-          "population": 703,
-          "is_capital": false
-        },
-        {
-          "name": "03",
-          "x": -33,
-          "y": 155,
-          "population": 663,
-          "is_capital": false
-        },
-        {
-          "name": "04",
-          "x": -32,
-          "y": 159,
-          "population": 298,
-          "is_capital": false
-        },
-        {
-          "name": "05",
-          "x": -32,
-          "y": 158,
-          "population": 504,
-          "is_capital": false
-        },
-        {
-          "name": "06",
-          "x": 0,
-          "y": 182,
-          "population": 760,
-          "is_capital": false
-        },
-        {
-          "name": "07",
-          "x": 0,
-          "y": 181,
-          "population": 367,
-          "is_capital": false
-        },
-        {
-          "name": "08",
-          "x": 27,
-          "y": 180,
-          "population": 181,
-          "is_capital": false
-        },
-        {
-          "name": "09",
-          "x": 28,
-          "y": 180,
-          "population": 14,
-          "is_capital": false
-        }
-      ]
-    },
-    {
       "id": 341,
       "name": "valbananaaa",
       "alliance": "Sud",
       "tribe": "Romans",
-      "population": 7283,
+      "population": 7338,
       "villages": [
         {
           "name": "04 Der weiß-rote Süden",
@@ -1882,7 +1924,7 @@
       "name": "Pudin Pokka",
       "alliance": "Medal Collector",
       "tribe": "Teutons",
-      "population": 6231,
+      "population": 6239,
       "villages": [
         {
           "name": "2",
@@ -1961,7 +2003,7 @@
       "name": "Sese",
       "alliance": "BC",
       "tribe": "Teutons",
-      "population": 6049,
+      "population": 6181,
       "villages": [
         {
           "name": "02-Best Clan",
@@ -2036,90 +2078,11 @@
       ]
     },
     {
-      "id": 356,
-      "name": "Don",
-      "alliance": "BC",
-      "tribe": "Teutons",
-      "population": 5831,
-      "villages": [
-        {
-          "name": "Hidden Leaf",
-          "x": 127,
-          "y": -104,
-          "population": 935,
-          "is_capital": true
-        },
-        {
-          "name": "Pain",
-          "x": 133,
-          "y": -66,
-          "population": 766,
-          "is_capital": false
-        },
-        {
-          "name": "Nagato",
-          "x": 128,
-          "y": -103,
-          "population": 755,
-          "is_capital": false
-        },
-        {
-          "name": "Konan",
-          "x": 127,
-          "y": -103,
-          "population": 689,
-          "is_capital": false
-        },
-        {
-          "name": "Yahiko",
-          "x": 125,
-          "y": -97,
-          "population": 496,
-          "is_capital": false
-        },
-        {
-          "name": "Bacterian village",
-          "x": 125,
-          "y": -96,
-          "population": 508,
-          "is_capital": false
-        },
-        {
-          "name": "Orochimaru",
-          "x": 126,
-          "y": -103,
-          "population": 482,
-          "is_capital": false
-        },
-        {
-          "name": "Itachi",
-          "x": 126,
-          "y": -104,
-          "population": 533,
-          "is_capital": false
-        },
-        {
-          "name": "Zetsu",
-          "x": 126,
-          "y": -102,
-          "population": 488,
-          "is_capital": false
-        },
-        {
-          "name": "Village 10",
-          "x": 127,
-          "y": -105,
-          "population": 7,
-          "is_capital": false
-        }
-      ]
-    },
-    {
       "id": 314,
       "name": "Lemon",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 5779,
+      "population": 6003,
       "villages": [
         {
           "name": "2",
@@ -2194,11 +2157,90 @@
       ]
     },
     {
+      "id": 356,
+      "name": "Don",
+      "alliance": "BC",
+      "tribe": "Teutons",
+      "population": 5969,
+      "villages": [
+        {
+          "name": "Hidden Leaf",
+          "x": 127,
+          "y": -104,
+          "population": 935,
+          "is_capital": true
+        },
+        {
+          "name": "Pain",
+          "x": 133,
+          "y": -66,
+          "population": 766,
+          "is_capital": false
+        },
+        {
+          "name": "Nagato",
+          "x": 128,
+          "y": -103,
+          "population": 755,
+          "is_capital": false
+        },
+        {
+          "name": "Konan",
+          "x": 127,
+          "y": -103,
+          "population": 689,
+          "is_capital": false
+        },
+        {
+          "name": "Yahiko",
+          "x": 125,
+          "y": -97,
+          "population": 496,
+          "is_capital": false
+        },
+        {
+          "name": "Bacterian village",
+          "x": 125,
+          "y": -96,
+          "population": 508,
+          "is_capital": false
+        },
+        {
+          "name": "Orochimaru",
+          "x": 126,
+          "y": -103,
+          "population": 482,
+          "is_capital": false
+        },
+        {
+          "name": "Itachi",
+          "x": 126,
+          "y": -104,
+          "population": 533,
+          "is_capital": false
+        },
+        {
+          "name": "Zetsu",
+          "x": 126,
+          "y": -102,
+          "population": 488,
+          "is_capital": false
+        },
+        {
+          "name": "Village 10",
+          "x": 127,
+          "y": -105,
+          "population": 7,
+          "is_capital": false
+        }
+      ]
+    },
+    {
       "id": 346,
       "name": "joe",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 5715,
+      "population": 5752,
       "villages": [
         {
           "name": "B-01",
@@ -2270,7 +2312,7 @@
       "name": "patriot",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 5273,
+      "population": 5389,
       "villages": [
         {
           "name": "perse",
@@ -2349,7 +2391,7 @@
       "name": "skapy",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 5188,
+      "population": 5218,
       "villages": [
         {
           "name": "000",
@@ -2410,73 +2452,145 @@
       ]
     },
     {
-      "id": 379,
-      "name": "Ekaterina",
-      "alliance": "No Balls",
+      "id": 334,
+      "name": "Bibi",
+      "alliance": "BC",
       "tribe": "Gauls",
-      "population": 5050,
+      "population": 4921,
       "villages": [
         {
-          "name": "01 Enigma",
-          "x": 143,
-          "y": 94,
-          "population": 1040,
+          "name": "Bibi 2",
+          "x": 101,
+          "y": -36,
+          "population": 852,
           "is_capital": true
         },
         {
-          "name": "00 Lelo",
-          "x": 0,
-          "y": 24,
-          "population": 580,
+          "name": "Bibi's 1 Village",
+          "x": 6,
+          "y": -20,
+          "population": 582,
           "is_capital": false
         },
         {
-          "name": "Village 3",
-          "x": 142,
-          "y": 91,
-          "population": 467,
+          "name": "Bibi 3",
+          "x": 94,
+          "y": -35,
+          "population": 810,
           "is_capital": false
         },
         {
-          "name": "Village 4",
-          "x": 145,
-          "y": 99,
-          "population": 485,
+          "name": "Bibi 4",
+          "x": 94,
+          "y": -37,
+          "population": 691,
           "is_capital": false
         },
         {
-          "name": "Village 5",
-          "x": 142,
-          "y": 94,
-          "population": 869,
+          "name": "Bibi 5",
+          "x": 89,
+          "y": -31,
+          "population": 562,
           "is_capital": false
         },
         {
-          "name": "Village 6",
-          "x": 154,
-          "y": 91,
-          "population": 455,
+          "name": "Bibi 6",
+          "x": 100,
+          "y": -35,
+          "population": 549,
           "is_capital": false
         },
         {
-          "name": "Village 7",
-          "x": 0,
-          "y": 23,
-          "population": 257,
+          "name": "Bibi 7",
+          "x": 88,
+          "y": -31,
+          "population": 322,
           "is_capital": false
         },
         {
-          "name": "Village 8",
-          "x": 142,
-          "y": 86,
-          "population": 474,
+          "name": "Bibi 8",
+          "x": 100,
+          "y": -36,
+          "population": 266,
           "is_capital": false
         },
         {
-          "name": "Village 9",
-          "x": 147,
-          "y": 96,
-          "population": 6,
+          "name": "Bibi 9",
+          "x": 87,
+          "y": -30,
+          "population": 63,
+          "is_capital": false
+        }
+      ]
+    },
+    {
+      "id": 318,
+      "name": "3DName",
+      "alliance": "公敵",
+      "tribe": "Gauls",
+      "population": 4872,
+      "villages": [
+        {
+          "name": "A02",
+          "x": 86,
+          "y": -143,
+          "population": 723,
+          "is_capital": true
+        },
+        {
+          "name": "А00",
+          "x": 10,
+          "y": -14,
+          "population": 720,
+          "is_capital": false
+        },
+        {
+          "name": "A01",
+          "x": 87,
+          "y": -143,
+          "population": 718,
+          "is_capital": false
+        },
+        {
+          "name": "A03",
+          "x": 85,
+          "y": -142,
+          "population": 640,
+          "is_capital": false
+        },
+        {
+          "name": "A04",
+          "x": 87,
+          "y": -144,
+          "population": 618,
+          "is_capital": false
+        },
+        {
+          "name": "A05",
+          "x": 88,
+          "y": -136,
+          "population": 387,
+          "is_capital": false
+        },
+        {
+          "name": "A06",
+          "x": 84,
+          "y": -133,
+          "population": 218,
+          "is_capital": false
+        },
+        {
+          "name": "А07",
+          "x": 83,
+          "y": -137,
+          "population": 109,
+          "is_capital": false
+        },
+        {
+          "name": "А08",
+          "x": 84,
+          "y": -140,
+          "population": 82,
           "is_capital": false
         }
       ]
@@ -2486,7 +2600,7 @@
       "name": "tutulache",
       "alliance": "No Balls",
       "tribe": "Teutons",
-      "population": 4835,
+      "population": 4870,
       "villages": [
         {
           "name": "sat 02",
@@ -2623,257 +2737,55 @@
       "name": "Jaguar",
       "alliance": "One Piece",
       "tribe": "Romans",
-      "population": 4795,
+      "population": 4806,
       "villages": [
         {
           "name": "Bolek i Lolek",
           "x": -13,
           "y": 42,
-          "population": 952,
+          "population": 1149,
           "is_capital": true
         },
         {
           "name": "Asterix i Obelix",
           "x": -16,
           "y": 36,
-          "population": 925,
+          "population": 976,
           "is_capital": false
         },
         {
           "name": "Chip i Dale",
           "x": -15,
           "y": 42,
-          "population": 649,
+          "population": 729,
           "is_capital": false
         },
         {
           "name": "Dziewczynka z zapałkami",
           "x": -12,
           "y": 41,
-          "population": 612,
+          "population": 711,
           "is_capital": false
         },
         {
           "name": "Ed Edd i Eddy",
           "x": -12,
           "y": 40,
-          "population": 389,
+          "population": 693,
           "is_capital": false
         },
         {
           "name": "Fineasz i Ferb",
           "x": -14,
           "y": 44,
-          "population": 32,
-          "is_capital": false
-        }
-      ]
-    },
-    {
-      "id": 334,
-      "name": "Bibi",
-      "alliance": "BC",
-      "tribe": "Gauls",
-      "population": 4711,
-      "villages": [
-        {
-          "name": "Bibi 2",
-          "x": 101,
-          "y": -36,
-          "population": 852,
-          "is_capital": true
-        },
-        {
-          "name": "Bibi's 1 Village",
-          "x": 6,
-          "y": -20,
-          "population": 582,
+          "population": 542,
           "is_capital": false
         },
         {
-          "name": "Bibi 3",
-          "x": 94,
-          "y": -35,
-          "population": 810,
-          "is_capital": false
-        },
-        {
-          "name": "Bibi 4",
-          "x": 94,
-          "y": -37,
-          "population": 691,
-          "is_capital": false
-        },
-        {
-          "name": "Bibi 5",
-          "x": 89,
-          "y": -31,
-          "population": 562,
-          "is_capital": false
-        },
-        {
-          "name": "Bibi 6",
-          "x": 100,
-          "y": -35,
-          "population": 549,
-          "is_capital": false
-        },
-        {
-          "name": "Bibi 7",
-          "x": 88,
-          "y": -31,
-          "population": 322,
-          "is_capital": false
-        },
-        {
-          "name": "Bibi 8",
-          "x": 100,
-          "y": -36,
-          "population": 266,
-          "is_capital": false
-        },
-        {
-          "name": "Bibi 9",
-          "x": 87,
-          "y": -30,
-          "population": 63,
-          "is_capital": false
-        }
-      ]
-    },
-    {
-      "id": 318,
-      "name": "3DName",
-      "alliance": "公敵",
-      "tribe": "Gauls",
-      "population": 4675,
-      "villages": [
-        {
-          "name": "A02",
-          "x": 86,
-          "y": -143,
-          "population": 723,
-          "is_capital": true
-        },
-        {
-          "name": "А00",
-          "x": 10,
-          "y": -14,
-          "population": 720,
-          "is_capital": false
-        },
-        {
-          "name": "A01",
-          "x": 87,
-          "y": -143,
-          "population": 718,
-          "is_capital": false
-        },
-        {
-          "name": "A03",
-          "x": 85,
-          "y": -142,
-          "population": 640,
-          "is_capital": false
-        },
-        {
-          "name": "A04",
-          "x": 87,
-          "y": -144,
-          "population": 618,
-          "is_capital": false
-        },
-        {
-          "name": "A05",
-          "x": 88,
-          "y": -136,
-          "population": 387,
-          "is_capital": false
-        },
-        {
-          "name": "A06",
-          "x": 84,
-          "y": -133,
-          "population": 218,
-          "is_capital": false
-        },
-        {
-          "name": "А07",
-          "x": 83,
-          "y": -137,
-          "population": 109,
-          "is_capital": false
-        },
-        {
-          "name": "А08",
-          "x": 84,
-          "y": -140,
-          "population": 82,
-          "is_capital": false
-        }
-      ]
-    },
-    {
-      "id": 350,
-      "name": "Zabant",
-      "alliance": "No Balls",
-      "tribe": "Gauls",
-      "population": 4648,
-      "villages": [
-        {
-          "name": "{00}",
-          "x": -7,
-          "y": -38,
-          "population": 968,
-          "is_capital": true
-        },
-        {
-          "name": "Zabant",
-          "x": -26,
-          "y": -8,
-          "population": 827,
-          "is_capital": false
-        },
-        {
-          "name": "{01}",
-          "x": -24,
-          "y": -37,
-          "population": 758,
-          "is_capital": false
-        },
-        {
-          "name": "{02}",
-          "x": -7,
-          "y": -39,
-          "population": 615,
-          "is_capital": false
-        },
-        {
-          "name": "{03}",
-          "x": -8,
-          "y": -38,
-          "population": 534,
-          "is_capital": false
-        },
-        {
-          "name": "{04}",
-          "x": -9,
-          "y": -39,
-          "population": 376,
-          "is_capital": false
-        },
-        {
-          "name": "{05}",
-          "x": -23,
-          "y": -37,
-          "population": 165,
-          "is_capital": false
-        },
-        {
-          "name": "Village 8",
-          "x": -26,
-          "y": -37,
-          "population": 2,
+          "name": "Gumisie",
+          "x": -16,
+          "y": 39,
+          "population": 6,
           "is_capital": false
         }
       ]
@@ -2883,13 +2795,13 @@
       "name": "DUSINKA",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 4586,
+      "population": 4716,
       "villages": [
         {
           "name": "01 Tears in heaven",
           "x": 97,
           "y": -130,
-          "population": 832,
+          "population": 865,
           "is_capital": true
         },
         {
@@ -2903,49 +2815,121 @@
           "name": "02 Heal the world",
           "x": 89,
           "y": -128,
-          "population": 679,
+          "population": 690,
           "is_capital": false
         },
         {
           "name": "03 First of may",
           "x": 99,
           "y": -135,
-          "population": 709,
+          "population": 713,
           "is_capital": false
         },
         {
           "name": "04 Forever and ever",
           "x": 98,
           "y": -135,
-          "population": 469,
+          "population": 557,
           "is_capital": false
         },
         {
           "name": "05 Hymn to hope",
           "x": 95,
           "y": -129,
-          "population": 469,
+          "population": 592,
           "is_capital": false
         },
         {
           "name": "06 I have a dream",
           "x": 93,
           "y": -124,
-          "population": 155,
+          "population": 281,
           "is_capital": false
         },
         {
           "name": "07 Silent night",
           "x": 100,
           "y": -128,
-          "population": 124,
+          "population": 285,
+          "is_capital": false
+        },
+        {
+          "name": "08 Let it be",
+          "x": 101,
+          "y": -126,
+          "population": 106,
+          "is_capital": false
+        },
+        {
+          "name": "Village 10",
+          "x": 91,
+          "y": -126,
+          "population": 14,
+          "is_capital": false
+        }
+      ]
+    },
+    {
+      "id": 379,
+      "name": "Ekaterina",
+      "alliance": "No Balls",
+      "tribe": "Gauls",
+      "population": 4574,
+      "villages": [
+        {
+          "name": "01 Enigma",
+          "x": 143,
+          "y": 94,
+          "population": 1050,
+          "is_capital": true
+        },
+        {
+          "name": "00 Lelo",
+          "x": 0,
+          "y": 24,
+          "population": 598,
+          "is_capital": false
+        },
+        {
+          "name": "Village 3",
+          "x": 142,
+          "y": 91,
+          "population": 487,
+          "is_capital": false
+        },
+        {
+          "name": "Village 4",
+          "x": 145,
+          "y": 99,
+          "population": 477,
+          "is_capital": false
+        },
+        {
+          "name": "Village 5",
+          "x": 142,
+          "y": 94,
+          "population": 869,
+          "is_capital": false
+        },
+        {
+          "name": "Village 6",
+          "x": 154,
+          "y": 91,
+          "population": 503,
+          "is_capital": false
+        },
+        {
+          "name": "Village 7",
+          "x": 0,
+          "y": 23,
+          "population": 441,
           "is_capital": false
         },
         {
           "name": "Village 9",
-          "x": 101,
-          "y": -126,
-          "population": 9,
+          "x": 147,
+          "y": 96,
+          "population": 149,
           "is_capital": false
         }
       ]
@@ -2955,7 +2939,7 @@
       "name": "Koordine",
       "alliance": "NT",
       "tribe": "Gauls",
-      "population": 4515,
+      "population": 4532,
       "villages": [
         {
           "name": "Eridai",
@@ -3106,7 +3090,7 @@
       "name": "Testing",
       "alliance": "Medal Collector",
       "tribe": "Romans",
-      "population": 3883,
+      "population": 3891,
       "villages": [
         {
           "name": "The Prodigy™",
@@ -3178,7 +3162,7 @@
       "name": "Castro",
       "alliance": "BC",
       "tribe": "Romans",
-      "population": 3856,
+      "population": 3889,
       "villages": [
         {
           "name": "01. Cuba",
@@ -3232,11 +3216,69 @@
       ]
     },
     {
+      "id": 350,
+      "name": "Zabant",
+      "alliance": "No Balls",
+      "tribe": "Gauls",
+      "population": 3770,
+      "villages": [
+        {
+          "name": "{00}",
+          "x": -7,
+          "y": -38,
+          "population": 1004,
+          "is_capital": true
+        },
+        {
+          "name": "{01}",
+          "x": -24,
+          "y": -37,
+          "population": 776,
+          "is_capital": false
+        },
+        {
+          "name": "{02}",
+          "x": -7,
+          "y": -39,
+          "population": 627,
+          "is_capital": false
+        },
+        {
+          "name": "{03}",
+          "x": -8,
+          "y": -38,
+          "population": 550,
+          "is_capital": false
+        },
+        {
+          "name": "{04}",
+          "x": -9,
+          "y": -39,
+          "population": 408,
+          "is_capital": false
+        },
+        {
+          "name": "{05}",
+          "x": -23,
+          "y": -37,
+          "population": 323,
+          "is_capital": false
+        },
+        {
+          "name": "Village 8",
+          "x": -26,
+          "y": -37,
+          "population": 82,
+          "is_capital": false
+        }
+      ]
+    },
+    {
       "id": 319,
       "name": "liv",
       "alliance": "No Balls",
       "tribe": "Gauls",
-      "population": 3561,
+      "population": 3718,
       "villages": [
         {
           "name": "0a",
@@ -3301,7 +3343,7 @@
       "name": "geta",
       "alliance": "No Balls",
       "tribe": "Gauls",
-      "population": 3541,
+      "population": 3590,
       "villages": [
         {
           "name": "Village 2",
@@ -3417,7 +3459,7 @@
       "name": "yagler",
       "alliance": null,
       "tribe": "Romans",
-      "population": 2897,
+      "population": 2950,
       "villages": [
         {
           "name": "Malazgirt",
@@ -3461,7 +3503,7 @@
       "name": "Ollay",
       "alliance": "Clean Livin'",
       "tribe": "Gauls",
-      "population": 2653,
+      "population": 2710,
       "villages": [
         {
           "name": "Village 2",
@@ -3494,11 +3536,48 @@
       ]
     },
     {
+      "id": 402,
+      "name": "Sirethas",
+      "alliance": "No Balls",
+      "tribe": "Teutons",
+      "population": 2607,
+      "villages": [
+        {
+          "name": "#A",
+          "x": 28,
+          "y": 117,
+          "population": 545,
+          "is_capital": true
+        },
+        {
+          "name": "Village 4",
+          "x": 27,
+          "y": 114,
+          "population": 2,
+          "is_capital": false
+        },
+        {
+          "name": "#B",
+          "x": 36,
+          "y": 123,
+          "population": 408,
+          "is_capital": false
+        },
+        {
+          "name": "#C",
+          "x": 29,
+          "y": 117,
+          "population": 299,
+          "is_capital": false
+        }
+      ]
+    },
+    {
       "id": 466,
       "name": "Bjorn Ironside",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 2532,
+      "population": 2603,
       "villages": [
         {
           "name": "4.0 Ragnarök",
@@ -3542,7 +3621,7 @@
       "name": "OnlyFarm",
       "alliance": "公敵",
       "tribe": "Romans",
-      "population": 2458,
+      "population": 2484,
       "villages": [
         {
           "name": "002",
@@ -3575,38 +3654,52 @@
       ]
     },
     {
-      "id": 402,
-      "name": "Sirethas",
-      "alliance": "No Balls",
-      "tribe": "Teutons",
-      "population": 2442,
+      "id": 463,
+      "name": "StOpEr",
+      "alliance": null,
+      "tribe": "Romans",
+      "population": 2385,
       "villages": [
         {
-          "name": "#A",
-          "x": 28,
-          "y": 117,
-          "population": 545,
+          "name": "STOPER 1",
+          "x": 55,
+          "y": -25,
+          "population": 424,
           "is_capital": true
         },
         {
-          "name": "Village 4",
-          "x": 27,
-          "y": 114,
-          "population": 2,
+          "name": "STOPER",
+          "x": 46,
+          "y": -18,
+          "population": 708,
           "is_capital": false
         },
         {
-          "name": "#B",
-          "x": 36,
-          "y": 123,
-          "population": 408,
+          "name": "STOPER 2",
+          "x": 58,
+          "y": -23,
+          "population": 558,
           "is_capital": false
         },
         {
-          "name": "#C",
-          "x": 29,
-          "y": 117,
-          "population": 299,
+          "name": "STOPER 3",
+          "x": 56,
+          "y": -24,
+          "population": 388,
+          "is_capital": false
+        },
+        {
+          "name": "STOPER 4",
+          "x": 54,
+          "y": -23,
+          "population": 231,
+          "is_capital": false
+        },
+        {
+          "name": "STOPER 5",
+          "x": 55,
+          "y": -26,
+          "population": 76,
           "is_capital": false
         }
       ]
@@ -3637,6 +3730,57 @@
           "x": 6,
           "y": 8,
           "population": 6,
+          "is_capital": false
+        }
+      ]
+    },
+    {
+      "id": 328,
+      "name": "Mishu23",
+      "alliance": "BC",
+      "tribe": "Teutons",
+      "population": 2245,
+      "villages": [
+        {
+          "name": "Vida 2",
+          "x": 116,
+          "y": -113,
+          "population": 705,
+          "is_capital": true
+        },
+        {
+          "name": "Vida",
+          "x": 18,
+          "y": -10,
+          "population": 491,
+          "is_capital": false
+        },
+        {
+          "name": "Vida 3",
+          "x": 115,
+          "y": -115,
+          "population": 349,
+          "is_capital": false
+        },
+        {
+          "name": "Vida 4",
+          "x": 115,
+          "y": -113,
+          "population": 402,
+          "is_capital": false
+        },
+        {
+          "name": "Vida 5",
+          "x": 116,
+          "y": -114,
+          "population": 178,
+          "is_capital": false
+        },
+        {
+          "name": "Village 6",
+          "x": 116,
+          "y": -112,
+          "population": 2,
           "is_capital": false
         }
       ]
@@ -3687,101 +3831,6 @@
           "name": "Village 6",
           "x": 194,
           "y": 184,
-          "population": 2,
-          "is_capital": false
-        }
-      ]
-    },
-    {
-      "id": 328,
-      "name": "Mishu23",
-      "alliance": "BC",
-      "tribe": "Teutons",
-      "population": 2221,
-      "villages": [
-        {
-          "name": "Vida 2",
-          "x": 116,
-          "y": -113,
-          "population": 705,
-          "is_capital": true
-        },
-        {
-          "name": "Vida",
-          "x": 18,
-          "y": -10,
-          "population": 491,
-          "is_capital": false
-        },
-        {
-          "name": "Vida 3",
-          "x": 115,
-          "y": -115,
-          "population": 349,
-          "is_capital": false
-        },
-        {
-          "name": "Vida 4",
-          "x": 115,
-          "y": -113,
-          "population": 402,
-          "is_capital": false
-        },
-        {
-          "name": "Vida 5",
-          "x": 116,
-          "y": -114,
-          "population": 178,
-          "is_capital": false
-        },
-        {
-          "name": "Village 6",
-          "x": 116,
-          "y": -112,
-          "population": 2,
-          "is_capital": false
-        }
-      ]
-    },
-    {
-      "id": 463,
-      "name": "StOpEr",
-      "alliance": null,
-      "tribe": "Romans",
-      "population": 2160,
-      "villages": [
-        {
-          "name": "STOPER 1",
-          "x": 55,
-          "y": -25,
-          "population": 390,
-          "is_capital": true
-        },
-        {
-          "name": "STOPER",
-          "x": 46,
-          "y": -18,
-          "population": 617,
-          "is_capital": false
-        },
-        {
-          "name": "STOPER 2",
-          "x": 58,
-          "y": -23,
-          "population": 385,
-          "is_capital": false
-        },
-        {
-          "name": "STOPER 3",
-          "x": 56,
-          "y": -24,
-          "population": 193,
-          "is_capital": false
-        },
-        {
-          "name": "Village 5",
-          "x": 54,
-          "y": -23,
           "population": 2,
           "is_capital": false
         }
@@ -3859,7 +3908,7 @@
       "name": "ch3cking",
       "alliance": null,
       "tribe": "Gauls",
-      "population": 1747,
+      "population": 1773,
       "villages": [
         {
           "name": "Village 2",
@@ -3899,41 +3948,11 @@
       ]
     },
     {
-      "id": 382,
-      "name": "Oana",
-      "alliance": "BC",
-      "tribe": "Romans",
-      "population": 1709,
-      "villages": [
-        {
-          "name": "02-Oana",
-          "x": 107,
-          "y": -21,
-          "population": 794,
-          "is_capital": true
-        },
-        {
-          "name": "03-Oana",
-          "x": 107,
-          "y": -17,
-          "population": 698,
-          "is_capital": false
-        },
-        {
-          "name": "Village 3",
-          "x": 112,
-          "y": -21,
-          "population": 2,
-          "is_capital": false
-        }
-      ]
-    },
-    {
       "id": 425,
       "name": "Brb",
       "alliance": null,
       "tribe": "Romans",
-      "population": 1698,
+      "population": 1749,
       "villages": [
         {
           "name": "B",
@@ -3968,6 +3987,36 @@
           "x": 17,
           "y": 34,
           "population": 22,
+          "is_capital": false
+        }
+      ]
+    },
+    {
+      "id": 382,
+      "name": "Oana",
+      "alliance": "BC",
+      "tribe": "Romans",
+      "population": 1718,
+      "villages": [
+        {
+          "name": "02-Oana",
+          "x": 107,
+          "y": -21,
+          "population": 794,
+          "is_capital": true
+        },
+        {
+          "name": "03-Oana",
+          "x": 107,
+          "y": -17,
+          "population": 698,
+          "is_capital": false
+        },
+        {
+          "name": "Village 3",
+          "x": 112,
+          "y": -21,
+          "population": 2,
           "is_capital": false
         }
       ]
@@ -4104,7 +4153,7 @@
       "name": "Bobbie",
       "alliance": null,
       "tribe": "Teutons",
-      "population": 1170,
+      "population": 1183,
       "villages": [
         {
           "name": "punter",
@@ -4134,20 +4183,57 @@
       "name": "PLi!SsKeNn",
       "alliance": null,
       "tribe": "Gauls",
-      "population": 1133,
+      "population": 1166,
       "villages": [
-        {
-          "name": "PLi!SsKeNn 00",
-          "x": -2,
-          "y": 34,
-          "population": 234,
-          "is_capital": false
-        },
         {
           "name": "Village 2",
           "x": -154,
           "y": 174,
-          "population": 9,
+          "population": 525,
+          "is_capital": true
+        },
+        {
+          "name": "PLi!SsKeNn 00",
+          "x": -2,
+          "y": 34,
+          "population": 634,
+          "is_capital": false
+        },
+        {
+          "name": "Village 3",
+          "x": -156,
+          "y": 173,
+          "population": 7,
+          "is_capital": false
+        }
+      ]
+    },
+    {
+      "id": 401,
+      "name": "Arie",
+      "alliance": null,
+      "tribe": "Romans",
+      "population": 1070,
+      "villages": [
+        {
+          "name": "01",
+          "x": -12,
+          "y": 4,
+          "population": 379,
+          "is_capital": true
+        },
+        {
+          "name": "02",
+          "x": -11,
+          "y": 4,
+          "population": 160,
+          "is_capital": false
+        },
+        {
+          "name": "Village 3",
+          "x": -11,
+          "y": 3,
+          "population": 2,
           "is_capital": false
         }
       ]
@@ -4177,36 +4263,6 @@
           "name": "Village 3",
           "x": -198,
           "y": -198,
-          "population": 2,
-          "is_capital": false
-        }
-      ]
-    },
-    {
-      "id": 401,
-      "name": "Arie",
-      "alliance": null,
-      "tribe": "Romans",
-      "population": 1049,
-      "villages": [
-        {
-          "name": "01",
-          "x": -12,
-          "y": 4,
-          "population": 379,
-          "is_capital": true
-        },
-        {
-          "name": "02",
-          "x": -11,
-          "y": 4,
-          "population": 160,
-          "is_capital": false
-        },
-        {
-          "name": "Village 3",
-          "x": -11,
-          "y": 3,
           "population": 2,
           "is_capital": false
         }
@@ -4461,6 +4517,29 @@
       ]
     },
     {
+      "id": 417,
+      "name": "bad",
+      "alliance": null,
+      "tribe": "Teutons",
+      "population": 439,
+      "villages": [
+        {
+          "name": "01",
+          "x": -162,
+          "y": 47,
+          "population": 397,
+          "is_capital": true
+        },
+        {
+          "name": "00",
+          "x": -164,
+          "y": 45,
+          "population": 42,
+          "is_capital": false
+        }
+      ]
+    },
+    {
       "id": 489,
       "name": "Doc",
       "alliance": null,
@@ -4511,6 +4590,29 @@
           "x": 58,
           "y": -44,
           "population": 2,
+          "is_capital": false
+        }
+      ]
+    },
+    {
+      "id": 513,
+      "name": "PlipPlop",
+      "alliance": null,
+      "tribe": "Teutons",
+      "population": 366,
+      "villages": [
+        {
+          "name": "Alpha",
+          "x": 78,
+          "y": -8,
+          "population": 274,
+          "is_capital": true
+        },
+        {
+          "name": "Beta",
+          "x": 86,
+          "y": -4,
+          "population": 92,
           "is_capital": false
         }
       ]
@@ -4621,14 +4723,44 @@
       "name": "MOCA",
       "alliance": null,
       "tribe": "Teutons",
-      "population": 315,
+      "population": 318,
       "villages": [
         {
-          "name": "MOCA's Village",
+          "name": "01 A",
           "x": 66,
           "y": 22,
-          "population": 3,
+          "population": 316,
           "is_capital": true
+        },
+        {
+          "name": "Village 2",
+          "x": 24,
+          "y": 179,
+          "population": 2,
+          "is_capital": false
+        }
+      ]
+    },
+    {
+      "id": 424,
+      "name": "belalang",
+      "alliance": "Medal Collector",
+      "tribe": "Romans",
+      "population": 310,
+      "villages": [
+        {
+          "name": "belalang",
+          "x": -18,
+          "y": 28,
+          "population": 191,
+          "is_capital": true
+        },
+        {
+          "name": "Village 2",
+          "x": 175,
+          "y": 186,
+          "population": 4,
+          "is_capital": false
         }
       ]
     },
@@ -4674,29 +4806,6 @@
           "x": 35,
           "y": -52,
           "population": 2,
-          "is_capital": false
-        }
-      ]
-    },
-    {
-      "id": 424,
-      "name": "belalang",
-      "alliance": "Medal Collector",
-      "tribe": "Romans",
-      "population": 296,
-      "villages": [
-        {
-          "name": "belalang",
-          "x": -18,
-          "y": 28,
-          "population": 191,
-          "is_capital": true
-        },
-        {
-          "name": "Village 2",
-          "x": 175,
-          "y": 186,
-          "population": 4,
           "is_capital": false
         }
       ]
@@ -4780,29 +4889,6 @@
       ]
     },
     {
-      "id": 321,
-      "name": "shacu",
-      "alliance": "Kings",
-      "tribe": "Teutons",
-      "population": 262,
-      "villages": [
-        {
-          "name": "00:00:00",
-          "x": 2,
-          "y": 16,
-          "population": 242,
-          "is_capital": true
-        },
-        {
-          "name": "Village 2",
-          "x": -164,
-          "y": 45,
-          "population": 2,
-          "is_capital": false
-        }
-      ]
-    },
-    {
       "id": 363,
       "name": "Hussar",
       "alliance": null,
@@ -4865,17 +4951,17 @@
       ]
     },
     {
-      "id": 417,
-      "name": "bad",
-      "alliance": null,
+      "id": 321,
+      "name": "shacu",
+      "alliance": "Kings",
       "tribe": "Teutons",
-      "population": 236,
+      "population": 232,
       "villages": [
         {
-          "name": "Village 2",
-          "x": -162,
-          "y": 47,
-          "population": 46,
+          "name": "00:00:00",
+          "x": 2,
+          "y": 16,
+          "population": 232,
           "is_capital": true
         }
       ]
@@ -4933,36 +5019,13 @@
       "name": "momo",
       "alliance": "Kings",
       "tribe": "Teutons",
-      "population": 200,
+      "population": 198,
       "villages": [
         {
           "name": "999",
           "x": 28,
           "y": 6,
-          "population": 208,
-          "is_capital": true
-        },
-        {
-          "name": "Village 2",
-          "x": -164,
-          "y": 48,
-          "population": 2,
-          "is_capital": false
-        }
-      ]
-    },
-    {
-      "id": 513,
-      "name": "PlipPlop",
-      "alliance": null,
-      "tribe": "Teutons",
-      "population": 193,
-      "villages": [
-        {
-          "name": "1",
-          "x": 78,
-          "y": -8,
-          "population": 193,
+          "population": 198,
           "is_capital": true
         }
       ]
@@ -5299,6 +5362,22 @@
           "x": 2,
           "y": 20,
           "population": 52,
+          "is_capital": true
+        }
+      ]
+    },
+    {
+      "id": 515,
+      "name": "rok",
+      "alliance": null,
+      "tribe": "Romans",
+      "population": 51,
+      "villages": [
+        {
+          "name": "Lolipoop",
+          "x": 20,
+          "y": -76,
+          "population": 51,
           "is_capital": true
         }
       ]
