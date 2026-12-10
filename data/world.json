@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_successful_scan_utc": "2026-12-10T04:04:22Z",
+  "last_successful_scan_utc": "2026-12-10T04:35:56Z",
   "players": [
     {
       "id": 315,
@@ -866,7 +866,7 @@
       "name": "TaiFck",
       "alliance": "No Balls",
       "tribe": "Teutons",
-      "population": 10638,
+      "population": 10680,
       "villages": [
         {
           "name": "Village 2",
@@ -994,7 +994,7 @@
       "name": "coffee",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 10471,
+      "population": 10549,
       "villages": [
         {
           "name": "Juhla Mokka",
@@ -1708,7 +1708,7 @@
       "name": "nikru",
       "alliance": "BC",
       "tribe": "Romans",
-      "population": 8198,
+      "population": 8229,
       "villages": [
         {
           "name": "00",
@@ -1801,7 +1801,7 @@
       "name": "valbananaaa",
       "alliance": "Sud",
       "tribe": "Romans",
-      "population": 7683,
+      "population": 7685,
       "villages": [
         {
           "name": "04 Der weiß-rote Süden",
@@ -1987,7 +1987,7 @@
       "name": "Sese",
       "alliance": "BC",
       "tribe": "Teutons",
-      "population": 6542,
+      "population": 6544,
       "villages": [
         {
           "name": "02-Best Clan",
@@ -2145,7 +2145,7 @@
       "name": "Lemon",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 6191,
+      "population": 6205,
       "villages": [
         {
           "name": "2",
@@ -2303,7 +2303,7 @@
       "name": "joe",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 5782,
+      "population": 5752,
       "villages": [
         {
           "name": "B-01",
@@ -2375,7 +2375,7 @@
       "name": "patriot",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 5705,
+      "population": 5711,
       "villages": [
         {
           "name": "perse",
@@ -2642,7 +2642,7 @@
       "name": "Koordine",
       "alliance": "NT",
       "tribe": "Gauls",
-      "population": 5212,
+      "population": 5239,
       "villages": [
         {
           "name": "Eridai",
@@ -2800,7 +2800,7 @@
       "name": "tutulache",
       "alliance": "No Balls",
       "tribe": "Teutons",
-      "population": 5092,
+      "population": 5093,
       "villages": [
         {
           "name": "sat 02",
@@ -3177,6 +3177,78 @@
       ]
     },
     {
+      "id": 418,
+      "name": "Testing",
+      "alliance": "Medal Collector",
+      "tribe": "Romans",
+      "population": 4224,
+      "villages": [
+        {
+          "name": "The Prodigy™",
+          "x": 189,
+          "y": 189,
+          "population": 976,
+          "is_capital": true
+        },
+        {
+          "name": "The Forgetten One™",
+          "x": -38,
+          "y": 10,
+          "population": 591,
+          "is_capital": false
+        },
+        {
+          "name": "The Singularity™",
+          "x": 188,
+          "y": 189,
+          "population": 931,
+          "is_capital": false
+        },
+        {
+          "name": "The Ancient One™",
+          "x": 188,
+          "y": 188,
+          "population": 565,
+          "is_capital": false
+        },
+        {
+          "name": "Phantom Lord",
+          "x": 188,
+          "y": 190,
+          "population": 311,
+          "is_capital": false
+        },
+        {
+          "name": "Triad Emperor",
+          "x": 187,
+          "y": 189,
+          "population": 41,
+          "is_capital": false
+        },
+        {
+          "name": "Legendary Warlord",
+          "x": 189,
+          "y": 188,
+          "population": 28,
+          "is_capital": false
+        },
+        {
+          "name": "Elemental Hero",
+          "x": 189,
+          "y": 190,
+          "population": 25,
+          "is_capital": false
+        },
+        {
+          "name": "Hexad Calamity",
+          "x": 187,
+          "y": 190,
+          "population": 2,
+          "is_capital": false
+        }
+      ]
+    },
+    {
       "id": 412,
       "name": "Castro",
       "alliance": "BC",
@@ -3307,83 +3379,11 @@
       ]
     },
     {
-      "id": 418,
-      "name": "Testing",
-      "alliance": "Medal Collector",
-      "tribe": "Romans",
-      "population": 3893,
-      "villages": [
-        {
-          "name": "The Prodigy™",
-          "x": 189,
-          "y": 189,
-          "population": 976,
-          "is_capital": true
-        },
-        {
-          "name": "The Forgetten One™",
-          "x": -38,
-          "y": 10,
-          "population": 591,
-          "is_capital": false
-        },
-        {
-          "name": "The Singularity™",
-          "x": 188,
-          "y": 189,
-          "population": 931,
-          "is_capital": false
-        },
-        {
-          "name": "The Ancient One™",
-          "x": 188,
-          "y": 188,
-          "population": 565,
-          "is_capital": false
-        },
-        {
-          "name": "Phantom Lord",
-          "x": 188,
-          "y": 190,
-          "population": 311,
-          "is_capital": false
-        },
-        {
-          "name": "Triad Emperor",
-          "x": 187,
-          "y": 189,
-          "population": 41,
-          "is_capital": false
-        },
-        {
-          "name": "Legendary Warlord",
-          "x": 189,
-          "y": 188,
-          "population": 28,
-          "is_capital": false
-        },
-        {
-          "name": "Elemental Hero",
-          "x": 189,
-          "y": 190,
-          "population": 25,
-          "is_capital": false
-        },
-        {
-          "name": "Hexad Calamity",
-          "x": 187,
-          "y": 190,
-          "population": 2,
-          "is_capital": false
-        }
-      ]
-    },
-    {
       "id": 350,
       "name": "Zabant",
       "alliance": "No Balls",
       "tribe": "Gauls",
-      "population": 3891,
+      "population": 3893,
       "villages": [
         {
           "name": "{00}",
@@ -3448,7 +3448,7 @@
       "name": "geta",
       "alliance": "No Balls",
       "tribe": "Gauls",
-      "population": 3670,
+      "population": 3671,
       "villages": [
         {
           "name": "Village 2",
@@ -3682,7 +3682,7 @@
       "name": "Bjorn Ironside",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 2706,
+      "population": 2710,
       "villages": [
         {
           "name": "5.0 Zoomies",
