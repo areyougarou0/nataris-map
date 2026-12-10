@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_successful_scan_utc": "2026-12-10T18:47:01Z",
+  "last_successful_scan_utc": "2026-12-10T18:54:55Z",
   "players": [
     {
       "id": 315,
       "name": "EVIL",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 22160,
+      "population": 22163,
       "villages": [
         {
           "name": "x03. 무신론 사회",
@@ -191,7 +191,7 @@
       "name": "Acelasieu",
       "alliance": "Sud",
       "tribe": "Gauls",
-      "population": 17361,
+      "population": 17380,
       "villages": [
         {
           "name": "0.0.0",
@@ -1008,7 +1008,7 @@
       "name": "coffee",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 10651,
+      "population": 10709,
       "villages": [
         {
           "name": "Juhla Mokka",
@@ -1115,7 +1115,7 @@
       "name": "Gates",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 10094,
+      "population": 10096,
       "villages": [
         {
           "name": "公敵",
@@ -1222,7 +1222,7 @@
       "name": "Outsider",
       "alliance": "No Balls",
       "tribe": "Teutons",
-      "population": 10068,
+      "population": 10073,
       "villages": [
         {
           "name": "a1",
@@ -1315,7 +1315,7 @@
       "name": "Flo",
       "alliance": "BC",
       "tribe": "Romans",
-      "population": 10026,
+      "population": 10038,
       "villages": [
         {
           "name": "Flo's Village 3",
@@ -1429,7 +1429,7 @@
       "name": "Tyr",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 9213,
+      "population": 9215,
       "villages": [
         {
           "name": "001",
@@ -1829,7 +1829,7 @@
       "name": "valbananaaa",
       "alliance": "Sud",
       "tribe": "Romans",
-      "population": 8088,
+      "population": 8094,
       "villages": [
         {
           "name": "04 Der weiß-rote Süden",
@@ -2015,7 +2015,7 @@
       "name": "Sese",
       "alliance": "BC",
       "tribe": "Teutons",
-      "population": 6894,
+      "population": 6911,
       "villages": [
         {
           "name": "02-Best Clan",
@@ -2101,7 +2101,7 @@
       "name": "Lemon",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 6279,
+      "population": 6281,
       "villages": [
         {
           "name": "2",
@@ -2259,7 +2259,7 @@
       "name": "Don",
       "alliance": "BC",
       "tribe": "Teutons",
-      "population": 6167,
+      "population": 6171,
       "villages": [
         {
           "name": "Hidden Leaf",
@@ -2338,7 +2338,7 @@
       "name": "patriot",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 5813,
+      "population": 5814,
       "villages": [
         {
           "name": "perse",
@@ -2417,7 +2417,7 @@
       "name": "joe",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 5731,
+      "population": 5732,
       "villages": [
         {
           "name": "B-01",
@@ -2489,7 +2489,7 @@
       "name": "Bibi",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 5537,
+      "population": 5538,
       "villages": [
         {
           "name": "Bibi 2",
@@ -2561,7 +2561,7 @@
       "name": "Jaguar",
       "alliance": "One Piece",
       "tribe": "Romans",
-      "population": 5432,
+      "population": 5433,
       "villages": [
         {
           "name": "Bolek i Lolek",
@@ -3576,7 +3576,7 @@
       "name": "Bjorn Ironside",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 3174,
+      "population": 3176,
       "villages": [
         {
           "name": "5.0 Zoomies",
@@ -3847,7 +3847,7 @@
       "name": "StOpEr",
       "alliance": null,
       "tribe": "Romans",
-      "population": 2780,
+      "population": 2781,
       "villages": [
         {
           "name": "STOPER 1",
@@ -4162,7 +4162,7 @@
       "name": "Oana",
       "alliance": "BC",
       "tribe": "Romans",
-      "population": 1840,
+      "population": 1841,
       "villages": [
         {
           "name": "02-Oana",
@@ -4515,7 +4515,7 @@
       "name": "bad",
       "alliance": null,
       "tribe": "Teutons",
-      "population": 908,
+      "population": 917,
       "villages": [
         {
           "name": "00",
