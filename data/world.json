@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_successful_scan_utc": "2026-12-10T03:39:23Z",
+  "last_successful_scan_utc": "2026-12-10T04:04:22Z",
   "players": [
     {
       "id": 315,
@@ -994,7 +994,7 @@
       "name": "coffee",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 10457,
+      "population": 10471,
       "villages": [
         {
           "name": "Juhla Mokka",
@@ -1101,7 +1101,7 @@
       "name": "Outsider",
       "alliance": "No Balls",
       "tribe": "Teutons",
-      "population": 9905,
+      "population": 9907,
       "villages": [
         {
           "name": "a1",
@@ -1708,7 +1708,7 @@
       "name": "nikru",
       "alliance": "BC",
       "tribe": "Romans",
-      "population": 8251,
+      "population": 8198,
       "villages": [
         {
           "name": "00",
@@ -1801,7 +1801,7 @@
       "name": "valbananaaa",
       "alliance": "Sud",
       "tribe": "Romans",
-      "population": 7679,
+      "population": 7683,
       "villages": [
         {
           "name": "04 Der weiß-rote Süden",
@@ -1987,7 +1987,7 @@
       "name": "Sese",
       "alliance": "BC",
       "tribe": "Teutons",
-      "population": 6538,
+      "population": 6542,
       "villages": [
         {
           "name": "02-Best Clan",
@@ -2145,7 +2145,7 @@
       "name": "Lemon",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 6190,
+      "population": 6191,
       "villages": [
         {
           "name": "2",
@@ -2375,7 +2375,7 @@
       "name": "patriot",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 5702,
+      "population": 5705,
       "villages": [
         {
           "name": "perse",
@@ -2638,83 +2638,11 @@
       ]
     },
     {
-      "id": 334,
-      "name": "Bibi",
-      "alliance": "BC",
-      "tribe": "Gauls",
-      "population": 5207,
-      "villages": [
-        {
-          "name": "Bibi 2",
-          "x": 101,
-          "y": -36,
-          "population": 852,
-          "is_capital": true
-        },
-        {
-          "name": "Bibi's 1 Village",
-          "x": 6,
-          "y": -20,
-          "population": 582,
-          "is_capital": false
-        },
-        {
-          "name": "Bibi 3",
-          "x": 94,
-          "y": -35,
-          "population": 810,
-          "is_capital": false
-        },
-        {
-          "name": "Bibi 4",
-          "x": 94,
-          "y": -37,
-          "population": 691,
-          "is_capital": false
-        },
-        {
-          "name": "Bibi 5",
-          "x": 89,
-          "y": -31,
-          "population": 562,
-          "is_capital": false
-        },
-        {
-          "name": "Bibi 6",
-          "x": 100,
-          "y": -35,
-          "population": 549,
-          "is_capital": false
-        },
-        {
-          "name": "Bibi 7",
-          "x": 88,
-          "y": -31,
-          "population": 322,
-          "is_capital": false
-        },
-        {
-          "name": "Bibi 8",
-          "x": 100,
-          "y": -36,
-          "population": 266,
-          "is_capital": false
-        },
-        {
-          "name": "Bibi 9",
-          "x": 87,
-          "y": -30,
-          "population": 63,
-          "is_capital": false
-        }
-      ]
-    },
-    {
       "id": 357,
       "name": "Koordine",
       "alliance": "NT",
       "tribe": "Gauls",
-      "population": 5188,
+      "population": 5212,
       "villages": [
         {
           "name": "Eridai",
@@ -2796,11 +2724,83 @@
       ]
     },
     {
+      "id": 334,
+      "name": "Bibi",
+      "alliance": "BC",
+      "tribe": "Gauls",
+      "population": 5207,
+      "villages": [
+        {
+          "name": "Bibi 2",
+          "x": 101,
+          "y": -36,
+          "population": 852,
+          "is_capital": true
+        },
+        {
+          "name": "Bibi's 1 Village",
+          "x": 6,
+          "y": -20,
+          "population": 582,
+          "is_capital": false
+        },
+        {
+          "name": "Bibi 3",
+          "x": 94,
+          "y": -35,
+          "population": 810,
+          "is_capital": false
+        },
+        {
+          "name": "Bibi 4",
+          "x": 94,
+          "y": -37,
+          "population": 691,
+          "is_capital": false
+        },
+        {
+          "name": "Bibi 5",
+          "x": 89,
+          "y": -31,
+          "population": 562,
+          "is_capital": false
+        },
+        {
+          "name": "Bibi 6",
+          "x": 100,
+          "y": -35,
+          "population": 549,
+          "is_capital": false
+        },
+        {
+          "name": "Bibi 7",
+          "x": 88,
+          "y": -31,
+          "population": 322,
+          "is_capital": false
+        },
+        {
+          "name": "Bibi 8",
+          "x": 100,
+          "y": -36,
+          "population": 266,
+          "is_capital": false
+        },
+        {
+          "name": "Bibi 9",
+          "x": 87,
+          "y": -30,
+          "population": 63,
+          "is_capital": false
+        }
+      ]
+    },
+    {
       "id": 340,
       "name": "tutulache",
       "alliance": "No Balls",
       "tribe": "Teutons",
-      "population": 5087,
+      "population": 5092,
       "villages": [
         {
           "name": "sat 02",
@@ -3109,7 +3109,7 @@
       "name": "sog",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 4238,
+      "population": 4240,
       "villages": [
         {
           "name": "00Hyperion",
@@ -3383,7 +3383,7 @@
       "name": "Zabant",
       "alliance": "No Balls",
       "tribe": "Gauls",
-      "population": 3888,
+      "population": 3891,
       "villages": [
         {
           "name": "{00}",
@@ -3608,7 +3608,7 @@
       "name": "Ollay",
       "alliance": "Clean Livin'",
       "tribe": "Gauls",
-      "population": 2923,
+      "population": 2927,
       "villages": [
         {
           "name": "Village 2",
@@ -3682,7 +3682,7 @@
       "name": "Bjorn Ironside",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 2704,
+      "population": 2706,
       "villages": [
         {
           "name": "5.0 Zoomies",
