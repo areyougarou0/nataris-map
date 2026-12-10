@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_successful_scan_utc": "2026-12-10T02:40:42Z",
+  "last_successful_scan_utc": "2026-12-10T03:03:51Z",
   "players": [
     {
       "id": 315,
@@ -994,7 +994,7 @@
       "name": "coffee",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 10407,
+      "population": 10451,
       "villages": [
         {
           "name": "Juhla Mokka",
@@ -1708,7 +1708,7 @@
       "name": "nikru",
       "alliance": "BC",
       "tribe": "Romans",
-      "population": 8226,
+      "population": 8201,
       "villages": [
         {
           "name": "00",
@@ -1792,6 +1792,99 @@
           "x": -105,
           "y": -189,
           "population": 8,
+          "is_capital": false
+        }
+      ]
+    },
+    {
+      "id": 341,
+      "name": "valbananaaa",
+      "alliance": "Sud",
+      "tribe": "Romans",
+      "population": 7671,
+      "villages": [
+        {
+          "name": "04 Der weiß-rote Süden",
+          "x": -13,
+          "y": -7,
+          "population": 980,
+          "is_capital": true
+        },
+        {
+          "name": "01 Der wilde Süden",
+          "x": -12,
+          "y": -2,
+          "population": 925,
+          "is_capital": false
+        },
+        {
+          "name": "02 Der ganze wilde Süden",
+          "x": -12,
+          "y": 0,
+          "population": 701,
+          "is_capital": false
+        },
+        {
+          "name": "03 Der strahlende Süden",
+          "x": -11,
+          "y": 0,
+          "population": 662,
+          "is_capital": false
+        },
+        {
+          "name": "05 Der fantastische Süden",
+          "x": -12,
+          "y": -6,
+          "population": 733,
+          "is_capital": false
+        },
+        {
+          "name": "06 Der ultimative Süden",
+          "x": -11,
+          "y": -7,
+          "population": 710,
+          "is_capital": false
+        },
+        {
+          "name": "07 Der stille Süden",
+          "x": -12,
+          "y": -10,
+          "population": 788,
+          "is_capital": false
+        },
+        {
+          "name": "08 Der korrespondierende Süden",
+          "x": -11,
+          "y": -10,
+          "population": 677,
+          "is_capital": false
+        },
+        {
+          "name": "09 Der ruhige Süden",
+          "x": -11,
+          "y": -11,
+          "population": 646,
+          "is_capital": false
+        },
+        {
+          "name": "10 Der bodenlose Süden",
+          "x": -12,
+          "y": -11,
+          "population": 565,
+          "is_capital": false
+        },
+        {
+          "name": "11 Der freundschaftliche Süden",
+          "x": 2,
+          "y": -7,
+          "population": 213,
+          "is_capital": false
+        },
+        {
+          "name": "Village 12",
+          "x": 1,
+          "y": -7,
+          "population": 33,
           "is_capital": false
         }
       ]
@@ -1890,104 +1983,11 @@
       ]
     },
     {
-      "id": 341,
-      "name": "valbananaaa",
-      "alliance": "Sud",
-      "tribe": "Romans",
-      "population": 7657,
-      "villages": [
-        {
-          "name": "04 Der weiß-rote Süden",
-          "x": -13,
-          "y": -7,
-          "population": 980,
-          "is_capital": true
-        },
-        {
-          "name": "01 Der wilde Süden",
-          "x": -12,
-          "y": -2,
-          "population": 925,
-          "is_capital": false
-        },
-        {
-          "name": "02 Der ganze wilde Süden",
-          "x": -12,
-          "y": 0,
-          "population": 701,
-          "is_capital": false
-        },
-        {
-          "name": "03 Der strahlende Süden",
-          "x": -11,
-          "y": 0,
-          "population": 662,
-          "is_capital": false
-        },
-        {
-          "name": "05 Der fantastische Süden",
-          "x": -12,
-          "y": -6,
-          "population": 733,
-          "is_capital": false
-        },
-        {
-          "name": "06 Der ultimative Süden",
-          "x": -11,
-          "y": -7,
-          "population": 710,
-          "is_capital": false
-        },
-        {
-          "name": "07 Der stille Süden",
-          "x": -12,
-          "y": -10,
-          "population": 788,
-          "is_capital": false
-        },
-        {
-          "name": "08 Der korrespondierende Süden",
-          "x": -11,
-          "y": -10,
-          "population": 677,
-          "is_capital": false
-        },
-        {
-          "name": "09 Der ruhige Süden",
-          "x": -11,
-          "y": -11,
-          "population": 646,
-          "is_capital": false
-        },
-        {
-          "name": "10 Der bodenlose Süden",
-          "x": -12,
-          "y": -11,
-          "population": 565,
-          "is_capital": false
-        },
-        {
-          "name": "11 Der freundschaftliche Süden",
-          "x": 2,
-          "y": -7,
-          "population": 213,
-          "is_capital": false
-        },
-        {
-          "name": "Village 12",
-          "x": 1,
-          "y": -7,
-          "population": 33,
-          "is_capital": false
-        }
-      ]
-    },
-    {
       "id": 360,
       "name": "Sese",
       "alliance": "BC",
       "tribe": "Teutons",
-      "population": 6522,
+      "population": 6533,
       "villages": [
         {
           "name": "02-Best Clan",
@@ -2375,7 +2375,7 @@
       "name": "patriot",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 5696,
+      "population": 5698,
       "villages": [
         {
           "name": "perse",
@@ -2714,7 +2714,7 @@
       "name": "Koordine",
       "alliance": "NT",
       "tribe": "Gauls",
-      "population": 5109,
+      "population": 5151,
       "villages": [
         {
           "name": "Eridai",
@@ -3044,7 +3044,7 @@
       "name": "Ekaterina",
       "alliance": "No Balls",
       "tribe": "Gauls",
-      "population": 4891,
+      "population": 4892,
       "villages": [
         {
           "name": "01 Enigma",
@@ -3383,27 +3383,27 @@
       "name": "Zabant",
       "alliance": "No Balls",
       "tribe": "Gauls",
-      "population": 3881,
+      "population": 3885,
       "villages": [
         {
           "name": "{00}",
           "x": -7,
           "y": -38,
-          "population": 1004,
+          "population": 1042,
           "is_capital": true
         },
         {
           "name": "{01}",
           "x": -24,
           "y": -37,
-          "population": 776,
+          "population": 787,
           "is_capital": false
         },
         {
           "name": "{02}",
           "x": -7,
           "y": -39,
-          "population": 627,
+          "population": 630,
           "is_capital": false
         },
         {
@@ -3417,21 +3417,28 @@
           "name": "{04}",
           "x": -9,
           "y": -39,
-          "population": 408,
+          "population": 410,
           "is_capital": false
         },
         {
           "name": "{05}",
           "x": -23,
           "y": -37,
-          "population": 323,
+          "population": 377,
           "is_capital": false
         },
         {
           "name": "Village 8",
           "x": -26,
           "y": -37,
-          "population": 82,
+          "population": 87,
+          "is_capital": false
+        },
+        {
+          "name": "Village 8",
+          "x": -26,
+          "y": -38,
+          "population": 2,
           "is_capital": false
         }
       ]
@@ -3601,7 +3608,7 @@
       "name": "Ollay",
       "alliance": "Clean Livin'",
       "tribe": "Gauls",
-      "population": 2878,
+      "population": 2907,
       "villages": [
         {
           "name": "Village 2",
@@ -3726,7 +3733,7 @@
       "name": "fideline",
       "alliance": null,
       "tribe": "Romans",
-      "population": 2687,
+      "population": 2693,
       "villages": [
         {
           "name": "FidelineRena",
@@ -4339,7 +4346,7 @@
       "name": "Arie",
       "alliance": null,
       "tribe": "Romans",
-      "population": 1155,
+      "population": 1157,
       "villages": [
         {
           "name": "01",
