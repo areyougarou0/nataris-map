@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_successful_scan_utc": "2026-12-11T03:47:16Z",
+  "last_successful_scan_utc": "2026-12-11T04:05:42Z",
   "players": [
     {
       "id": 315,
@@ -638,7 +638,7 @@
       "name": "Massaro",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 13310,
+      "population": 13381,
       "villages": [
         {
           "name": "Aprozi",
@@ -1022,7 +1022,7 @@
       "name": "Outsider",
       "alliance": "No Balls",
       "tribe": "Teutons",
-      "population": 10231,
+      "population": 10235,
       "villages": [
         {
           "name": "a1",
@@ -1229,7 +1229,7 @@
       "name": "Gates",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 10154,
+      "population": 10163,
       "villages": [
         {
           "name": "公敵",
@@ -2036,7 +2036,7 @@
       "name": "Sese",
       "alliance": "BC",
       "tribe": "Teutons",
-      "population": 7136,
+      "population": 7138,
       "villages": [
         {
           "name": "02-Best Clan",
@@ -2733,7 +2733,7 @@
       "name": "Koordine",
       "alliance": "NT",
       "tribe": "Gauls",
-      "population": 5426,
+      "population": 5457,
       "villages": [
         {
           "name": "Eridai",
@@ -3107,7 +3107,7 @@
       "name": "tutulache",
       "alliance": "No Balls",
       "tribe": "Teutons",
-      "population": 4875,
+      "population": 4876,
       "villages": [
         {
           "name": "sat 02",
@@ -3618,7 +3618,7 @@
       "name": "Bjorn Ironside",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 3339,
+      "population": 3342,
       "villages": [
         {
           "name": "5.0 Zoomies",
@@ -4301,7 +4301,7 @@
       "name": "Arie",
       "alliance": null,
       "tribe": "Romans",
-      "population": 1372,
+      "population": 1375,
       "villages": [
         {
           "name": "01",
