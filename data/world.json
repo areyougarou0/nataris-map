@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_successful_scan_utc": "2026-12-11T02:09:30Z",
+  "last_successful_scan_utc": "2026-12-11T02:43:28Z",
   "players": [
     {
       "id": 315,
@@ -638,7 +638,7 @@
       "name": "Massaro",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 13263,
+      "population": 13265,
       "villages": [
         {
           "name": "Aprozi",
@@ -1229,7 +1229,7 @@
       "name": "Gates",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 10135,
+      "population": 10141,
       "villages": [
         {
           "name": "公敵",
@@ -1850,7 +1850,7 @@
       "name": "valbananaaa",
       "alliance": "Sud",
       "tribe": "Romans",
-      "population": 8283,
+      "population": 8287,
       "villages": [
         {
           "name": "04 Der weiß-rote Süden",
@@ -2208,7 +2208,7 @@
       "name": "Lemon",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 6271,
+      "population": 6273,
       "villages": [
         {
           "name": "2",
@@ -2524,7 +2524,7 @@
       "name": "Jaguar",
       "alliance": "One Piece",
       "tribe": "Romans",
-      "population": 5725,
+      "population": 5742,
       "villages": [
         {
           "name": "Bolek i Lolek",
@@ -3021,7 +3021,7 @@
       "name": "Koordine",
       "alliance": "NT",
       "tribe": "Gauls",
-      "population": 5346,
+      "population": 5353,
       "villages": [
         {
           "name": "Eridai",
@@ -3720,7 +3720,7 @@
       "name": "Ollay",
       "alliance": "Clean Livin'",
       "tribe": "Gauls",
-      "population": 3202,
+      "population": 3211,
       "villages": [
         {
           "name": "Village 2",
@@ -4086,7 +4086,7 @@
       "name": "ch3cking",
       "alliance": null,
       "tribe": "Gauls",
-      "population": 2181,
+      "population": 2187,
       "villages": [
         {
           "name": "Village 2",
@@ -4301,7 +4301,7 @@
       "name": "Arie",
       "alliance": null,
       "tribe": "Romans",
-      "population": 1364,
+      "population": 1368,
       "villages": [
         {
           "name": "01",
