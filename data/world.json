@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_successful_scan_utc": "2026-12-12T21:57:49Z",
+  "last_successful_scan_utc": "2026-12-12T22:20:02Z",
   "players": [
     {
       "id": 315,
@@ -212,7 +212,7 @@
       "name": "Acelasieu",
       "alliance": "Sud",
       "tribe": "Gauls",
-      "population": 20319,
+      "population": 20491,
       "villages": [
         {
           "name": "0.0.0",
@@ -524,7 +524,7 @@
       "name": "Zeon",
       "alliance": "BC",
       "tribe": "Teutons",
-      "population": 14838,
+      "population": 14840,
       "villages": [
         {
           "name": "01 Zeon",
@@ -687,7 +687,7 @@
       "name": "Massaro",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 14694,
+      "population": 14705,
       "villages": [
         {
           "name": "Aprozi",
@@ -964,7 +964,7 @@
       "name": "Flo",
       "alliance": "BC",
       "tribe": "Romans",
-      "population": 11711,
+      "population": 11729,
       "villages": [
         {
           "name": "Flo's Village 3",
@@ -1734,7 +1734,7 @@
       "name": "DRACULA",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 9595,
+      "population": 9597,
       "villages": [
         {
           "name": "01",
@@ -1834,7 +1834,7 @@
       "name": "valbananaaa",
       "alliance": "Sud",
       "tribe": "Romans",
-      "population": 9204,
+      "population": 9215,
       "villages": [
         {
           "name": "04 Der weiß-rote Süden",
@@ -2120,7 +2120,7 @@
       "name": "Sese",
       "alliance": "BC",
       "tribe": "Teutons",
-      "population": 8145,
+      "population": 8148,
       "villages": [
         {
           "name": "02-Best Clan",
@@ -2306,7 +2306,7 @@
       "name": "yagler",
       "alliance": null,
       "tribe": "Romans",
-      "population": 6959,
+      "population": 6960,
       "villages": [
         {
           "name": "Malazgirt",
@@ -2378,7 +2378,7 @@
       "name": "Bibi",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 6928,
+      "population": 6938,
       "villages": [
         {
           "name": "Bibi 2",
@@ -2550,7 +2550,7 @@
       "name": "Jaguar",
       "alliance": "One Piece",
       "tribe": "Romans",
-      "population": 6777,
+      "population": 6789,
       "villages": [
         {
           "name": "Bolek i Lolek",
@@ -2701,7 +2701,7 @@
       "name": "Koordine",
       "alliance": "NT",
       "tribe": "Gauls",
-      "population": 6403,
+      "population": 6411,
       "villages": [
         {
           "name": "Eridai",
@@ -2952,7 +2952,7 @@
       "name": "3DName",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 6161,
+      "population": 6166,
       "villages": [
         {
           "name": "A02",
@@ -3038,7 +3038,7 @@
       "name": "DUSINKA",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 5985,
+      "population": 5998,
       "villages": [
         {
           "name": "01 Tears in heaven",
@@ -3124,7 +3124,7 @@
       "name": "joe",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 5953,
+      "population": 5955,
       "villages": [
         {
           "name": "B-01",
@@ -3419,7 +3419,7 @@
       "name": "liv",
       "alliance": "No Balls",
       "tribe": "Gauls",
-      "population": 5042,
+      "population": 5045,
       "villages": [
         {
           "name": "0a",
@@ -3974,7 +3974,7 @@
       "name": "StOpEr",
       "alliance": null,
       "tribe": "Romans",
-      "population": 3467,
+      "population": 3471,
       "villages": [
         {
           "name": "STOPER 1",
@@ -4259,7 +4259,7 @@
       "name": "ch3cking",
       "alliance": null,
       "tribe": "Gauls",
-      "population": 2422,
+      "population": 2431,
       "villages": [
         {
           "name": "Village 2",
@@ -4361,7 +4361,7 @@
       "name": "Oana",
       "alliance": "BC",
       "tribe": "Romans",
-      "population": 2154,
+      "population": 2156,
       "villages": [
         {
           "name": "02-Oana",
@@ -4539,7 +4539,7 @@
       "name": "Arie",
       "alliance": null,
       "tribe": "Romans",
-      "population": 1754,
+      "population": 1756,
       "villages": [
         {
           "name": "01",
