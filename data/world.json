@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_successful_scan_utc": "2026-12-12T03:41:23Z",
+  "last_successful_scan_utc": "2026-12-12T04:12:40Z",
   "players": [
     {
       "id": 315,
@@ -361,7 +361,7 @@
       "name": "DreamTeam",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 14678,
+      "population": 14680,
       "villages": [
         {
           "name": "[01] Team",
@@ -517,7 +517,7 @@
       "name": "Massaro",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 14375,
+      "population": 14382,
       "villages": [
         {
           "name": "Aprozi",
@@ -1185,7 +1185,7 @@
       "name": "Gates",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 10711,
+      "population": 10735,
       "villages": [
         {
           "name": "公敵",
@@ -1392,7 +1392,7 @@
       "name": "Tyr",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 10403,
+      "population": 10407,
       "villages": [
         {
           "name": "001",
@@ -1834,7 +1834,7 @@
       "name": "valbananaaa",
       "alliance": "Sud",
       "tribe": "Romans",
-      "population": 8946,
+      "population": 8949,
       "villages": [
         {
           "name": "04 Der weiß-rote Süden",
@@ -2460,6 +2460,71 @@
       ]
     },
     {
+      "id": 421,
+      "name": "Jaguar",
+      "alliance": "One Piece",
+      "tribe": "Romans",
+      "population": 6320,
+      "villages": [
+        {
+          "name": "Bolek i Lolek",
+          "x": -13,
+          "y": 42,
+          "population": 1175,
+          "is_capital": true
+        },
+        {
+          "name": "Asterix i Obelix",
+          "x": -16,
+          "y": 36,
+          "population": 976,
+          "is_capital": false
+        },
+        {
+          "name": "Chip i Dale",
+          "x": -15,
+          "y": 42,
+          "population": 796,
+          "is_capital": false
+        },
+        {
+          "name": "Dziewczynka z zapałkami",
+          "x": -12,
+          "y": 41,
+          "population": 716,
+          "is_capital": false
+        },
+        {
+          "name": "Ed Edd i Eddy",
+          "x": -12,
+          "y": 40,
+          "population": 705,
+          "is_capital": false
+        },
+        {
+          "name": "Fineasz i Ferb",
+          "x": -14,
+          "y": 44,
+          "population": 668,
+          "is_capital": false
+        },
+        {
+          "name": "Gumisie",
+          "x": -16,
+          "y": 39,
+          "population": 471,
+          "is_capital": false
+        },
+        {
+          "name": "Herkules",
+          "x": -15,
+          "y": 39,
+          "population": 38,
+          "is_capital": false
+        }
+      ]
+    },
+    {
       "id": 460,
       "name": "patriot",
       "alliance": "BC",
@@ -2534,71 +2599,6 @@
           "x": -35,
           "y": 159,
           "population": 2,
-          "is_capital": false
-        }
-      ]
-    },
-    {
-      "id": 421,
-      "name": "Jaguar",
-      "alliance": "One Piece",
-      "tribe": "Romans",
-      "population": 6311,
-      "villages": [
-        {
-          "name": "Bolek i Lolek",
-          "x": -13,
-          "y": 42,
-          "population": 1175,
-          "is_capital": true
-        },
-        {
-          "name": "Asterix i Obelix",
-          "x": -16,
-          "y": 36,
-          "population": 976,
-          "is_capital": false
-        },
-        {
-          "name": "Chip i Dale",
-          "x": -15,
-          "y": 42,
-          "population": 796,
-          "is_capital": false
-        },
-        {
-          "name": "Dziewczynka z zapałkami",
-          "x": -12,
-          "y": 41,
-          "population": 716,
-          "is_capital": false
-        },
-        {
-          "name": "Ed Edd i Eddy",
-          "x": -12,
-          "y": 40,
-          "population": 705,
-          "is_capital": false
-        },
-        {
-          "name": "Fineasz i Ferb",
-          "x": -14,
-          "y": 44,
-          "population": 668,
-          "is_capital": false
-        },
-        {
-          "name": "Gumisie",
-          "x": -16,
-          "y": 39,
-          "population": 471,
-          "is_capital": false
-        },
-        {
-          "name": "Herkules",
-          "x": -15,
-          "y": 39,
-          "population": 38,
           "is_capital": false
         }
       ]
@@ -2766,7 +2766,7 @@
       "name": "Koordine",
       "alliance": "NT",
       "tribe": "Gauls",
-      "population": 6153,
+      "population": 6157,
       "villages": [
         {
           "name": "Eridai",
@@ -2945,7 +2945,7 @@
       "name": "joe",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 5767,
+      "population": 5771,
       "villages": [
         {
           "name": "B-01",
@@ -3168,7 +3168,7 @@
       "name": "M4LDITO",
       "alliance": "公敵",
       "tribe": "Romans",
-      "population": 5381,
+      "population": 5383,
       "villages": [
         {
           "name": "01] M.",
@@ -3326,7 +3326,7 @@
       "name": "liv",
       "alliance": "No Balls",
       "tribe": "Gauls",
-      "population": 4699,
+      "population": 4701,
       "villages": [
         {
           "name": "0a",
@@ -3621,7 +3621,7 @@
       "name": "yagler",
       "alliance": null,
       "tribe": "Romans",
-      "population": 4293,
+      "population": 4294,
       "villages": [
         {
           "name": "Malazgirt",
@@ -4006,7 +4006,7 @@
       "name": "Sirethas",
       "alliance": "No Balls",
       "tribe": "Teutons",
-      "population": 2929,
+      "population": 2933,
       "villages": [
         {
           "name": "#A",
@@ -4462,7 +4462,7 @@
       "name": "Arie",
       "alliance": null,
       "tribe": "Romans",
-      "population": 1623,
+      "population": 1625,
       "villages": [
         {
           "name": "01",
