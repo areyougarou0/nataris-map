@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_successful_scan_utc": "2026-12-12T03:10:37Z",
+  "last_successful_scan_utc": "2026-12-12T03:41:23Z",
   "players": [
     {
       "id": 315,
@@ -361,7 +361,7 @@
       "name": "DreamTeam",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 14668,
+      "population": 14678,
       "villages": [
         {
           "name": "[01] Team",
@@ -1185,7 +1185,7 @@
       "name": "Gates",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 10682,
+      "population": 10711,
       "villages": [
         {
           "name": "公敵",
@@ -1299,7 +1299,7 @@
       "name": "Outsider",
       "alliance": "No Balls",
       "tribe": "Teutons",
-      "population": 10556,
+      "population": 10558,
       "villages": [
         {
           "name": "a1",
@@ -1834,7 +1834,7 @@
       "name": "valbananaaa",
       "alliance": "Sud",
       "tribe": "Romans",
-      "population": 8944,
+      "population": 8946,
       "villages": [
         {
           "name": "04 Der weiß-rote Süden",
@@ -2378,7 +2378,7 @@
       "name": "Ekaterina",
       "alliance": "No Balls",
       "tribe": "Gauls",
-      "population": 6338,
+      "population": 6342,
       "villages": [
         {
           "name": "01 Enigma",
@@ -3168,7 +3168,7 @@
       "name": "M4LDITO",
       "alliance": "公敵",
       "tribe": "Romans",
-      "population": 5358,
+      "population": 5381,
       "villages": [
         {
           "name": "01] M.",
@@ -3621,7 +3621,7 @@
       "name": "yagler",
       "alliance": null,
       "tribe": "Romans",
-      "population": 4292,
+      "population": 4293,
       "villages": [
         {
           "name": "Malazgirt",
@@ -3867,7 +3867,7 @@
       "name": "Ollay",
       "alliance": "Clean Livin'",
       "tribe": "Gauls",
-      "population": 3414,
+      "population": 3418,
       "villages": [
         {
           "name": "Village 2",
@@ -3904,7 +3904,7 @@
       "name": "fideline",
       "alliance": null,
       "tribe": "Romans",
-      "population": 3168,
+      "population": 3169,
       "villages": [
         {
           "name": "FidelineRena",
@@ -4182,7 +4182,7 @@
       "name": "ch3cking",
       "alliance": null,
       "tribe": "Gauls",
-      "population": 2265,
+      "population": 2269,
       "villages": [
         {
           "name": "Village 2",
