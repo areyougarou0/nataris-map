@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_successful_scan_utc": "2026-12-12T23:40:56Z",
+  "last_successful_scan_utc": "2026-12-13T00:16:34Z",
   "players": [
     {
       "id": 315,
       "name": "EVIL",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 25530,
+      "population": 25535,
       "villages": [
         {
           "name": "x03. 보이스피싱",
@@ -212,7 +212,7 @@
       "name": "Acelasieu",
       "alliance": "Sud",
       "tribe": "Gauls",
-      "population": 20499,
+      "population": 20501,
       "villages": [
         {
           "name": "0.0.0",
@@ -964,7 +964,7 @@
       "name": "Flo",
       "alliance": "BC",
       "tribe": "Romans",
-      "population": 11757,
+      "population": 11775,
       "villages": [
         {
           "name": "Flo's Village 3",
@@ -1185,7 +1185,7 @@
       "name": "Gates",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 10996,
+      "population": 11008,
       "villages": [
         {
           "name": "公敵",
@@ -1299,7 +1299,7 @@
       "name": "Tyr",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 10714,
+      "population": 10717,
       "villages": [
         {
           "name": "001",
@@ -1499,7 +1499,7 @@
       "name": "hazzard",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 10492,
+      "population": 10563,
       "villages": [
         {
           "name": "001 hazzard",
@@ -1734,7 +1734,7 @@
       "name": "DRACULA",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 9603,
+      "population": 9605,
       "villages": [
         {
           "name": "01",
@@ -1834,7 +1834,7 @@
       "name": "valbananaaa",
       "alliance": "Sud",
       "tribe": "Romans",
-      "population": 9249,
+      "population": 9261,
       "villages": [
         {
           "name": "04 Der weiß-rote Süden",
@@ -2120,7 +2120,7 @@
       "name": "Sese",
       "alliance": "BC",
       "tribe": "Teutons",
-      "population": 8150,
+      "population": 8160,
       "villages": [
         {
           "name": "02-Best Clan",
@@ -2213,7 +2213,7 @@
       "name": "Don",
       "alliance": "BC",
       "tribe": "Teutons",
-      "population": 8030,
+      "population": 8033,
       "villages": [
         {
           "name": "Hidden Leaf",
@@ -2306,7 +2306,7 @@
       "name": "Bibi",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 6976,
+      "population": 6971,
       "villages": [
         {
           "name": "Bibi 2",
@@ -2550,7 +2550,7 @@
       "name": "Jaguar",
       "alliance": "One Piece",
       "tribe": "Romans",
-      "population": 6819,
+      "population": 6834,
       "villages": [
         {
           "name": "Bolek i Lolek",
@@ -2701,7 +2701,7 @@
       "name": "Koordine",
       "alliance": "NT",
       "tribe": "Gauls",
-      "population": 6439,
+      "population": 6443,
       "villages": [
         {
           "name": "Eridai",
@@ -2952,7 +2952,7 @@
       "name": "3DName",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 6191,
+      "population": 6193,
       "villages": [
         {
           "name": "A02",
@@ -3419,7 +3419,7 @@
       "name": "liv",
       "alliance": "No Balls",
       "tribe": "Gauls",
-      "population": 5050,
+      "population": 5058,
       "villages": [
         {
           "name": "0a",
@@ -3570,7 +3570,7 @@
       "name": "Testing",
       "alliance": "Medal Collector",
       "tribe": "Romans",
-      "population": 4741,
+      "population": 4743,
       "villages": [
         {
           "name": "The Prodigy™",
@@ -3656,7 +3656,7 @@
       "name": "sog",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 4447,
+      "population": 4452,
       "villages": [
         {
           "name": "00Hyperion",
@@ -4296,7 +4296,7 @@
       "name": "ch3cking",
       "alliance": null,
       "tribe": "Gauls",
-      "population": 2458,
+      "population": 2467,
       "villages": [
         {
           "name": "Village 2",
