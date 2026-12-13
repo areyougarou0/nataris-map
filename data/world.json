@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_successful_scan_utc": "2026-12-13T01:57:59Z",
+  "last_successful_scan_utc": "2026-12-13T02:22:10Z",
   "players": [
     {
       "id": 315,
       "name": "EVIL",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 25771,
+      "population": 25569,
       "villages": [
         {
           "name": "x03. 보이스피싱",
@@ -146,35 +146,35 @@
           "name": "x19. ਨਸ਼ਾ ਤਸਕਰੀ",
           "x": 71,
           "y": -166,
-          "population": 860,
+          "population": 867,
           "is_capital": false
         },
         {
           "name": "x20. ពលកម្មបង្ខំ",
           "x": 67,
           "y": -164,
-          "population": 840,
+          "population": 848,
           "is_capital": false
         },
         {
           "name": "x21. ⠎⠑⠭⠞⠕⠗⠞⠊⠕⠝",
           "x": 67,
           "y": -165,
-          "population": 865,
+          "population": 871,
           "is_capital": false
         },
         {
           "name": "x22. .-. .- -. ... --- --",
           "x": 67,
           "y": -166,
-          "population": 824,
+          "population": 830,
           "is_capital": false
         },
         {
           "name": "x23. സ്ത്രീധനം",
           "x": 71,
           "y": -162,
-          "population": 805,
+          "population": 807,
           "is_capital": false
         },
         {
@@ -203,13 +203,6 @@
           "x": 66,
           "y": -164,
           "population": 631,
-          "is_capital": false
-        },
-        {
-          "name": "WW village",
-          "x": 129,
-          "y": -150,
-          "population": 199,
           "is_capital": false
         }
       ]
@@ -1199,7 +1192,7 @@
       "name": "Gates",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 11048,
+      "population": 11050,
       "villages": [
         {
           "name": "公敵",
@@ -1748,13 +1741,13 @@
       "name": "DRACULA",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 9609,
+      "population": 9808,
       "villages": [
         {
           "name": "01",
           "x": 138,
           "y": -130,
-          "population": 1101,
+          "population": 1095,
           "is_capital": true
         },
         {
@@ -1768,7 +1761,7 @@
           "name": "02",
           "x": 127,
           "y": -135,
-          "population": 683,
+          "population": 689,
           "is_capital": false
         },
         {
@@ -1782,7 +1775,7 @@
           "name": "04",
           "x": 138,
           "y": -128,
-          "population": 815,
+          "population": 828,
           "is_capital": false
         },
         {
@@ -1796,49 +1789,56 @@
           "name": "06",
           "x": 67,
           "y": -163,
-          "population": 835,
+          "population": 954,
           "is_capital": false
         },
         {
           "name": "07",
           "x": 137,
           "y": -129,
-          "population": 735,
+          "population": 774,
           "is_capital": false
         },
         {
           "name": "08",
           "x": 137,
           "y": -128,
-          "population": 655,
+          "population": 693,
           "is_capital": false
         },
         {
           "name": "09",
           "x": 137,
           "y": -130,
-          "population": 621,
+          "population": 674,
           "is_capital": false
         },
         {
           "name": "10",
           "x": 139,
           "y": -132,
-          "population": 552,
+          "population": 723,
           "is_capital": false
         },
         {
           "name": "Village 12",
           "x": 137,
           "y": -131,
-          "population": 235,
+          "population": 570,
           "is_capital": false
         },
         {
           "name": "Village 13",
           "x": 138,
           "y": -132,
-          "population": 2,
+          "population": 206,
+          "is_capital": false
+        },
+        {
+          "name": "WW village",
+          "x": 129,
+          "y": -150,
+          "population": 199,
           "is_capital": false
         }
       ]
@@ -1848,7 +1848,7 @@
       "name": "valbananaaa",
       "alliance": "Sud",
       "tribe": "Romans",
-      "population": 9304,
+      "population": 9306,
       "villages": [
         {
           "name": "04 Der weiß-rote Süden",
@@ -2041,7 +2041,7 @@
       "name": "Sese",
       "alliance": "BC",
       "tribe": "Teutons",
-      "population": 8286,
+      "population": 8292,
       "villages": [
         {
           "name": "02-Best Clan",
@@ -2406,7 +2406,7 @@
       "name": "Bibi",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 6991,
+      "population": 7001,
       "villages": [
         {
           "name": "Bibi 2",
@@ -2564,7 +2564,7 @@
       "name": "Jaguar",
       "alliance": "One Piece",
       "tribe": "Romans",
-      "population": 6915,
+      "population": 6926,
       "villages": [
         {
           "name": "Bolek i Lolek",
@@ -2636,7 +2636,7 @@
       "name": "Koordine",
       "alliance": "NT",
       "tribe": "Gauls",
-      "population": 6517,
+      "population": 6537,
       "villages": [
         {
           "name": "Eridai",
@@ -3275,7 +3275,7 @@
       "name": "tutulache",
       "alliance": "No Balls",
       "tribe": "Teutons",
-      "population": 5503,
+      "population": 5506,
       "villages": [
         {
           "name": "sat 02",
@@ -3512,7 +3512,7 @@
       "name": "Castro",
       "alliance": "BC",
       "tribe": "Romans",
-      "population": 4837,
+      "population": 4839,
       "villages": [
         {
           "name": "01. Cuba",
@@ -4046,7 +4046,7 @@
       "name": "fideline",
       "alliance": null,
       "tribe": "Romans",
-      "population": 3458,
+      "population": 3467,
       "villages": [
         {
           "name": "FidelineRena",
@@ -4310,7 +4310,7 @@
       "name": "ch3cking",
       "alliance": null,
       "tribe": "Gauls",
-      "population": 2499,
+      "population": 2510,
       "villages": [
         {
           "name": "Village 2",
@@ -4419,7 +4419,7 @@
       "name": "Oana",
       "alliance": "BC",
       "tribe": "Romans",
-      "population": 2123,
+      "population": 2127,
       "villages": [
         {
           "name": "02-Oana",
@@ -5030,7 +5030,7 @@
       "name": "wanted",
       "alliance": null,
       "tribe": "Teutons",
-      "population": 520,
+      "population": 521,
       "villages": [
         {
           "name": "wanted",
