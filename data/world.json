@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_successful_scan_utc": "2026-12-14T03:00:39Z",
+  "last_successful_scan_utc": "2026-12-14T03:40:15Z",
   "players": [
     {
       "id": 315,
@@ -375,7 +375,7 @@
       "name": "Massaro",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 15460,
+      "population": 15467,
       "villages": [
         {
           "name": "Aprozi",
@@ -1127,7 +1127,7 @@
       "name": "Gates",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 11959,
+      "population": 11962,
       "villages": [
         {
           "name": "公敵",
@@ -1455,7 +1455,7 @@
       "name": "hazzard",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 11223,
+      "population": 11225,
       "villages": [
         {
           "name": "001 hazzard",
@@ -1925,7 +1925,7 @@
       "name": "valbananaaa",
       "alliance": "Sud",
       "tribe": "Romans",
-      "population": 9624,
+      "population": 9636,
       "villages": [
         {
           "name": "04 Der weiß-rote Süden",
@@ -2225,7 +2225,7 @@
       "name": "Don",
       "alliance": "BC",
       "tribe": "Teutons",
-      "population": 8638,
+      "population": 8640,
       "villages": [
         {
           "name": "Hidden Leaf",
@@ -2497,7 +2497,7 @@
       "name": "Bibi",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 7488,
+      "population": 7491,
       "villages": [
         {
           "name": "Bibi 2",
@@ -2683,7 +2683,7 @@
       "name": "Koordine",
       "alliance": "NT",
       "tribe": "Gauls",
-      "population": 7131,
+      "population": 7165,
       "villages": [
         {
           "name": "Eridai",
@@ -3350,7 +3350,7 @@
       "name": "tutulache",
       "alliance": "No Balls",
       "tribe": "Teutons",
-      "population": 6008,
+      "population": 6012,
       "villages": [
         {
           "name": "sat 02",
@@ -3443,7 +3443,7 @@
       "name": "skapy",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 5822,
+      "population": 5824,
       "villages": [
         {
           "name": "000",
@@ -3505,6 +3505,13 @@
           "name": "Village 9",
           "x": 171,
           "y": 6,
+          "population": 2,
+          "is_capital": false
+        },
+        {
+          "name": "Village 10",
+          "x": 171,
+          "y": 5,
           "population": 2,
           "is_capital": false
         }
@@ -3587,7 +3594,7 @@
       "name": "liv",
       "alliance": "No Balls",
       "tribe": "Gauls",
-      "population": 5340,
+      "population": 5342,
       "villages": [
         {
           "name": "0a",
@@ -3666,7 +3673,7 @@
       "name": "Castro",
       "alliance": "BC",
       "tribe": "Romans",
-      "population": 5042,
+      "population": 5044,
       "villages": [
         {
           "name": "01. Cuba",
@@ -4091,7 +4098,7 @@
       "name": "geta",
       "alliance": "No Balls",
       "tribe": "Gauls",
-      "population": 3914,
+      "population": 3916,
       "villages": [
         {
           "name": "Village 2",
@@ -4163,7 +4170,7 @@
       "name": "fideline",
       "alliance": null,
       "tribe": "Romans",
-      "population": 3776,
+      "population": 3783,
       "villages": [
         {
           "name": "FidelineRena",
@@ -4659,7 +4666,7 @@
       "name": "Brb",
       "alliance": null,
       "tribe": "Romans",
-      "population": 2123,
+      "population": 2126,
       "villages": [
         {
           "name": "B",
