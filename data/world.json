@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_successful_scan_utc": "2026-12-14T17:49:55Z",
+  "last_successful_scan_utc": "2026-12-14T18:19:39Z",
   "players": [
     {
       "id": 315,
@@ -219,7 +219,7 @@
       "name": "Acelasieu",
       "alliance": "Sud",
       "tribe": "Gauls",
-      "population": 22123,
+      "population": 22139,
       "villages": [
         {
           "name": "0.0.0",
@@ -389,7 +389,7 @@
       "name": "Massaro",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 15951,
+      "population": 15958,
       "villages": [
         {
           "name": "Aprozi",
@@ -538,7 +538,7 @@
       "name": "Zeon",
       "alliance": "BC",
       "tribe": "Teutons",
-      "population": 15615,
+      "population": 15648,
       "villages": [
         {
           "name": "01 Zeon",
@@ -871,7 +871,7 @@
       "name": "TaiFck",
       "alliance": "No Balls",
       "tribe": "Teutons",
-      "population": 12999,
+      "population": 13001,
       "villages": [
         {
           "name": "Village 2",
@@ -1020,7 +1020,7 @@
       "name": "Flo",
       "alliance": "BC",
       "tribe": "Romans",
-      "population": 12488,
+      "population": 12573,
       "villages": [
         {
           "name": "Flo's Village 3",
@@ -1155,7 +1155,7 @@
       "name": "Gates",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 12105,
+      "population": 12109,
       "villages": [
         {
           "name": "公敵",
@@ -1418,7 +1418,7 @@
       "name": "Outsider",
       "alliance": "No Balls",
       "tribe": "Teutons",
-      "population": 11818,
+      "population": 11844,
       "villages": [
         {
           "name": "a1",
@@ -1632,7 +1632,7 @@
       "name": "Tyr",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 11018,
+      "population": 11020,
       "villages": [
         {
           "name": "001",
@@ -1739,7 +1739,7 @@
       "name": "DRACULA",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 10096,
+      "population": 10098,
       "villages": [
         {
           "name": "01",
@@ -1844,6 +1844,113 @@
           "x": 129,
           "y": -149,
           "population": 2,
+          "is_capital": false
+        }
+      ]
+    },
+    {
+      "id": 341,
+      "name": "valbananaaa",
+      "alliance": "Sud",
+      "tribe": "Romans",
+      "population": 10005,
+      "villages": [
+        {
+          "name": "04 Der weiß-rote Süden",
+          "x": -13,
+          "y": -7,
+          "population": 992,
+          "is_capital": true
+        },
+        {
+          "name": "01 Der wilde Süden",
+          "x": -12,
+          "y": -2,
+          "population": 960,
+          "is_capital": false
+        },
+        {
+          "name": "02 Der ganze wilde Süden",
+          "x": -12,
+          "y": 0,
+          "population": 740,
+          "is_capital": false
+        },
+        {
+          "name": "03 Der strahlende Süden",
+          "x": -11,
+          "y": 0,
+          "population": 703,
+          "is_capital": false
+        },
+        {
+          "name": "05 Der fantastische Süden",
+          "x": -12,
+          "y": -6,
+          "population": 775,
+          "is_capital": false
+        },
+        {
+          "name": "06 Der ultimative Süden",
+          "x": -11,
+          "y": -7,
+          "population": 761,
+          "is_capital": false
+        },
+        {
+          "name": "07 Der stille Süden",
+          "x": -12,
+          "y": -10,
+          "population": 829,
+          "is_capital": false
+        },
+        {
+          "name": "08 Der korrespondierende Süden",
+          "x": -11,
+          "y": -10,
+          "population": 717,
+          "is_capital": false
+        },
+        {
+          "name": "09 Der ruhige Süden",
+          "x": -11,
+          "y": -11,
+          "population": 708,
+          "is_capital": false
+        },
+        {
+          "name": "10 Der bodenlose Süden",
+          "x": -12,
+          "y": -11,
+          "population": 668,
+          "is_capital": false
+        },
+        {
+          "name": "11 Der freundschaftliche Süden",
+          "x": 2,
+          "y": -7,
+          "population": 662,
+          "is_capital": false
+        },
+        {
+          "name": "12 Der ideenlose Süden",
+          "x": 1,
+          "y": -7,
+          "population": 612,
+          "is_capital": false
+        },
+        {
+          "name": "13 Der kämpfende Süden",
+          "x": 13,
+          "y": 13,
+          "population": 315,
+          "is_capital": false
+        },
+        {
+          "name": "14 Der gedenkende Süden",
+          "x": 12,
+          "y": 12,
+          "population": 6,
           "is_capital": false
         }
       ]
@@ -1956,118 +2063,11 @@
       ]
     },
     {
-      "id": 341,
-      "name": "valbananaaa",
-      "alliance": "Sud",
-      "tribe": "Romans",
-      "population": 9995,
-      "villages": [
-        {
-          "name": "04 Der weiß-rote Süden",
-          "x": -13,
-          "y": -7,
-          "population": 992,
-          "is_capital": true
-        },
-        {
-          "name": "01 Der wilde Süden",
-          "x": -12,
-          "y": -2,
-          "population": 960,
-          "is_capital": false
-        },
-        {
-          "name": "02 Der ganze wilde Süden",
-          "x": -12,
-          "y": 0,
-          "population": 740,
-          "is_capital": false
-        },
-        {
-          "name": "03 Der strahlende Süden",
-          "x": -11,
-          "y": 0,
-          "population": 703,
-          "is_capital": false
-        },
-        {
-          "name": "05 Der fantastische Süden",
-          "x": -12,
-          "y": -6,
-          "population": 775,
-          "is_capital": false
-        },
-        {
-          "name": "06 Der ultimative Süden",
-          "x": -11,
-          "y": -7,
-          "population": 761,
-          "is_capital": false
-        },
-        {
-          "name": "07 Der stille Süden",
-          "x": -12,
-          "y": -10,
-          "population": 829,
-          "is_capital": false
-        },
-        {
-          "name": "08 Der korrespondierende Süden",
-          "x": -11,
-          "y": -10,
-          "population": 717,
-          "is_capital": false
-        },
-        {
-          "name": "09 Der ruhige Süden",
-          "x": -11,
-          "y": -11,
-          "population": 708,
-          "is_capital": false
-        },
-        {
-          "name": "10 Der bodenlose Süden",
-          "x": -12,
-          "y": -11,
-          "population": 668,
-          "is_capital": false
-        },
-        {
-          "name": "11 Der freundschaftliche Süden",
-          "x": 2,
-          "y": -7,
-          "population": 662,
-          "is_capital": false
-        },
-        {
-          "name": "12 Der ideenlose Süden",
-          "x": 1,
-          "y": -7,
-          "population": 612,
-          "is_capital": false
-        },
-        {
-          "name": "13 Der kämpfende Süden",
-          "x": 13,
-          "y": 13,
-          "population": 315,
-          "is_capital": false
-        },
-        {
-          "name": "14 Der gedenkende Süden",
-          "x": 12,
-          "y": 12,
-          "population": 6,
-          "is_capital": false
-        }
-      ]
-    },
-    {
       "id": 360,
       "name": "Sese",
       "alliance": "BC",
       "tribe": "Teutons",
-      "population": 9268,
+      "population": 9353,
       "villages": [
         {
           "name": "02-Best Clan",
@@ -2288,7 +2288,7 @@
       "name": "Jaguar",
       "alliance": "One Piece",
       "tribe": "Romans",
-      "population": 8890,
+      "population": 8901,
       "villages": [
         {
           "name": "Bolek i Lolek",
@@ -2560,7 +2560,7 @@
       "name": "Bibi",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 8125,
+      "population": 8160,
       "villages": [
         {
           "name": "Bibi 2",
@@ -2753,7 +2753,7 @@
       "name": "3DName",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 7496,
+      "population": 7500,
       "villages": [
         {
           "name": "A02",
@@ -2946,7 +2946,7 @@
       "name": "yagler",
       "alliance": null,
       "tribe": "Romans",
-      "population": 7187,
+      "population": 7189,
       "villages": [
         {
           "name": "Malazgirt",
@@ -3018,7 +3018,7 @@
       "name": "DUSINKA",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 6727,
+      "population": 6731,
       "villages": [
         {
           "name": "01 Tears in heaven",
@@ -3111,7 +3111,7 @@
       "name": "joe",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 6686,
+      "population": 6694,
       "villages": [
         {
           "name": "B-01",
@@ -3197,7 +3197,7 @@
       "name": "Lemon",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 6623,
+      "population": 6626,
       "villages": [
         {
           "name": "2",
@@ -3276,7 +3276,7 @@
       "name": "skapy",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 6394,
+      "population": 6397,
       "villages": [
         {
           "name": "000",
@@ -3613,7 +3613,7 @@
       "name": "M4LDITO",
       "alliance": "公敵",
       "tribe": "Romans",
-      "population": 5815,
+      "population": 5819,
       "villages": [
         {
           "name": "01] M.",
@@ -3685,7 +3685,7 @@
       "name": "liv",
       "alliance": "No Balls",
       "tribe": "Gauls",
-      "population": 5485,
+      "population": 5490,
       "villages": [
         {
           "name": "0a",
@@ -3764,7 +3764,7 @@
       "name": "Castro",
       "alliance": "BC",
       "tribe": "Romans",
-      "population": 5285,
+      "population": 5291,
       "villages": [
         {
           "name": "01. Cuba",
@@ -4008,7 +4008,7 @@
       "name": "Ollay",
       "alliance": "Clean Livin'",
       "tribe": "Gauls",
-      "population": 4148,
+      "population": 4160,
       "villages": [
         {
           "name": "Village 2",
@@ -4059,7 +4059,7 @@
       "name": "fideline",
       "alliance": null,
       "tribe": "Romans",
-      "population": 4123,
+      "population": 4127,
       "villages": [
         {
           "name": "FidelineRena",
@@ -4131,7 +4131,7 @@
       "name": "Bjorn Ironside",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 4092,
+      "population": 4094,
       "villages": [
         {
           "name": "5.0 Zoomies",
@@ -4544,7 +4544,7 @@
       "name": "ch3cking",
       "alliance": null,
       "tribe": "Gauls",
-      "population": 2736,
+      "population": 2739,
       "villages": [
         {
           "name": "Village 2",
@@ -4602,7 +4602,7 @@
       "name": "Mishu23",
       "alliance": "BC",
       "tribe": "Teutons",
-      "population": 2704,
+      "population": 2706,
       "villages": [
         {
           "name": "Vida 2",
@@ -4704,7 +4704,7 @@
       "name": "Oana",
       "alliance": "BC",
       "tribe": "Romans",
-      "population": 2415,
+      "population": 2418,
       "villages": [
         {
           "name": "02-Oana",
@@ -4836,7 +4836,7 @@
       "name": "bad",
       "alliance": null,
       "tribe": "Teutons",
-      "population": 2148,
+      "population": 2153,
       "villages": [
         {
           "name": "00",
@@ -4896,7 +4896,7 @@
       "name": "Arie",
       "alliance": null,
       "tribe": "Romans",
-      "population": 1812,
+      "population": 1815,
       "villages": [
         {
           "name": "01",
@@ -4963,7 +4963,7 @@
       "name": "PlipPlop",
       "alliance": "Nataris",
       "tribe": "Teutons",
-      "population": 1577,
+      "population": 1580,
       "villages": [
         {
           "name": "Beta",
@@ -5134,7 +5134,7 @@
       "name": "csam",
       "alliance": "BC",
       "tribe": "Teutons",
-      "population": 1255,
+      "population": 1260,
       "villages": [
         {
           "name": "csam",
@@ -5242,7 +5242,7 @@
       "name": "Doc",
       "alliance": null,
       "tribe": "Teutons",
-      "population": 745,
+      "population": 747,
       "villages": [
         {
           "name": "Doc's Village",
