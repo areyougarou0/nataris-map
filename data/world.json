@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_successful_scan_utc": "2026-12-15T04:29:54Z",
+  "last_successful_scan_utc": "2026-12-15T04:53:58Z",
   "players": [
     {
       "id": 315,
       "name": "EVIL",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 26836,
+      "population": 26842,
       "villages": [
         {
           "name": "x03. 보이스피싱",
@@ -410,7 +410,7 @@
       "name": "Massaro",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 16232,
+      "population": 16264,
       "villages": [
         {
           "name": "Aprozi",
@@ -1788,7 +1788,7 @@
       "name": "DRACULA",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 10242,
+      "population": 10280,
       "villages": [
         {
           "name": "01",
@@ -1902,7 +1902,7 @@
       "name": "valbananaaa",
       "alliance": "Sud",
       "tribe": "Romans",
-      "population": 10154,
+      "population": 10156,
       "villages": [
         {
           "name": "04 Der weiß-rote Süden",
@@ -2616,7 +2616,7 @@
       "name": "Krauly",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 8314,
+      "population": 8353,
       "villages": [
         {
           "name": "[02] Krauly",
@@ -2809,7 +2809,7 @@
       "name": "Koordine",
       "alliance": "NT",
       "tribe": "Gauls",
-      "population": 8047,
+      "population": 8052,
       "villages": [
         {
           "name": "Eridai",
@@ -3002,7 +3002,7 @@
       "name": "yagler",
       "alliance": null,
       "tribe": "Romans",
-      "population": 7226,
+      "population": 7228,
       "villages": [
         {
           "name": "Malazgirt",
@@ -3253,7 +3253,7 @@
       "name": "Lemon",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 6693,
+      "population": 6694,
       "villages": [
         {
           "name": "2",
@@ -3432,7 +3432,7 @@
       "name": "tutulache",
       "alliance": "No Balls",
       "tribe": "Teutons",
-      "population": 6415,
+      "population": 6417,
       "villages": [
         {
           "name": "sat 02",
@@ -5202,7 +5202,7 @@
       "name": "PLi!SsKeNn",
       "alliance": "Medal Collector",
       "tribe": "Gauls",
-      "population": 1309,
+      "population": 1311,
       "villages": [
         {
           "name": "Village 2",
@@ -5340,7 +5340,7 @@
       "name": "MOCA",
       "alliance": null,
       "tribe": "Teutons",
-      "population": 769,
+      "population": 763,
       "villages": [
         {
           "name": "01 A",
@@ -5726,7 +5726,7 @@
       "name": "adids",
       "alliance": "???",
       "tribe": "Gauls",
-      "population": 329,
+      "population": 333,
       "villages": [
         {
           "name": "adids",
