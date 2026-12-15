@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_successful_scan_utc": "2026-12-15T03:03:11Z",
+  "last_successful_scan_utc": "2026-12-15T03:22:45Z",
   "players": [
     {
       "id": 315,
@@ -899,7 +899,7 @@
       "name": "TaiFck",
       "alliance": "No Balls",
       "tribe": "Teutons",
-      "population": 13271,
+      "population": 13273,
       "villages": [
         {
           "name": "Village 2",
@@ -1902,7 +1902,7 @@
       "name": "valbananaaa",
       "alliance": "Sud",
       "tribe": "Romans",
-      "population": 10142,
+      "population": 10144,
       "villages": [
         {
           "name": "04 Der weiß-rote Süden",
@@ -2344,7 +2344,7 @@
       "name": "Jaguar",
       "alliance": "One Piece",
       "tribe": "Romans",
-      "population": 9076,
+      "population": 9078,
       "villages": [
         {
           "name": "Bolek i Lolek",
@@ -2523,7 +2523,7 @@
       "name": "Bibi",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 8417,
+      "population": 8418,
       "villages": [
         {
           "name": "Bibi 2",
@@ -2709,7 +2709,7 @@
       "name": "Ekaterina",
       "alliance": "No Balls",
       "tribe": "Gauls",
-      "population": 8055,
+      "population": 8059,
       "villages": [
         {
           "name": "01 Enigma",
@@ -2809,7 +2809,7 @@
       "name": "Koordine",
       "alliance": "NT",
       "tribe": "Gauls",
-      "population": 7814,
+      "population": 7932,
       "villages": [
         {
           "name": "Eridai",
@@ -3002,7 +3002,7 @@
       "name": "yagler",
       "alliance": null,
       "tribe": "Romans",
-      "population": 7207,
+      "population": 7211,
       "villages": [
         {
           "name": "Malazgirt",
@@ -4171,7 +4171,7 @@
       "name": "Ollay",
       "alliance": "Clean Livin'",
       "tribe": "Gauls",
-      "population": 4261,
+      "population": 4263,
       "villages": [
         {
           "name": "Village 2",
@@ -4635,7 +4635,7 @@
       "name": "ch3cking",
       "alliance": null,
       "tribe": "Gauls",
-      "population": 2818,
+      "population": 2820,
       "villages": [
         {
           "name": "Village 2",
@@ -4934,7 +4934,7 @@
       "name": "bad",
       "alliance": null,
       "tribe": "Teutons",
-      "population": 2204,
+      "population": 2206,
       "villages": [
         {
           "name": "00",
