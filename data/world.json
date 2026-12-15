@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_successful_scan_utc": "2026-12-15T04:53:58Z",
+  "last_successful_scan_utc": "2026-12-15T05:16:25Z",
   "players": [
     {
       "id": 315,
       "name": "EVIL",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 26842,
+      "population": 26848,
       "villages": [
         {
           "name": "x03. 보이스피싱",
@@ -410,7 +410,7 @@
       "name": "Massaro",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 16264,
+      "population": 16269,
       "villages": [
         {
           "name": "Aprozi",
@@ -1190,7 +1190,7 @@
       "name": "Gates",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 12309,
+      "population": 12313,
       "villages": [
         {
           "name": "公敵",
@@ -2616,7 +2616,7 @@
       "name": "Krauly",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 8353,
+      "population": 8356,
       "villages": [
         {
           "name": "[02] Krauly",
@@ -2809,7 +2809,7 @@
       "name": "Koordine",
       "alliance": "NT",
       "tribe": "Gauls",
-      "population": 8052,
+      "population": 8056,
       "villages": [
         {
           "name": "Eridai",
@@ -2909,7 +2909,7 @@
       "name": "3DName",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 7563,
+      "population": 7565,
       "villages": [
         {
           "name": "A02",
@@ -3253,7 +3253,7 @@
       "name": "Lemon",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 6694,
+      "population": 6695,
       "villages": [
         {
           "name": "2",
@@ -3432,7 +3432,7 @@
       "name": "tutulache",
       "alliance": "No Balls",
       "tribe": "Teutons",
-      "population": 6417,
+      "population": 6431,
       "villages": [
         {
           "name": "sat 02",
@@ -4287,7 +4287,7 @@
       "name": "geta",
       "alliance": "No Balls",
       "tribe": "Gauls",
-      "population": 4061,
+      "population": 4072,
       "villages": [
         {
           "name": "Village 2",
@@ -4366,7 +4366,7 @@
       "name": "StOpEr",
       "alliance": "Nataris",
       "tribe": "Romans",
-      "population": 3993,
+      "population": 3998,
       "villages": [
         {
           "name": "STOPER 1",
@@ -4994,7 +4994,7 @@
       "name": "Arie",
       "alliance": null,
       "tribe": "Romans",
-      "population": 1873,
+      "population": 1884,
       "villages": [
         {
           "name": "01",
