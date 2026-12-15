@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_successful_scan_utc": "2026-12-15T03:54:39Z",
+  "last_successful_scan_utc": "2026-12-15T04:29:54Z",
   "players": [
     {
       "id": 315,
@@ -410,7 +410,7 @@
       "name": "Massaro",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 16225,
+      "population": 16232,
       "villages": [
         {
           "name": "Aprozi",
@@ -1902,7 +1902,7 @@
       "name": "valbananaaa",
       "alliance": "Sud",
       "tribe": "Romans",
-      "population": 10152,
+      "population": 10154,
       "villages": [
         {
           "name": "04 Der weiß-rote Süden",
@@ -2116,7 +2116,7 @@
       "name": "Don",
       "alliance": "BC",
       "tribe": "Teutons",
-      "population": 9741,
+      "population": 9745,
       "villages": [
         {
           "name": "Hidden Leaf",
@@ -2809,7 +2809,7 @@
       "name": "Koordine",
       "alliance": "NT",
       "tribe": "Gauls",
-      "population": 8030,
+      "population": 8047,
       "villages": [
         {
           "name": "Eridai",
@@ -3002,7 +3002,7 @@
       "name": "yagler",
       "alliance": null,
       "tribe": "Romans",
-      "population": 7222,
+      "population": 7226,
       "villages": [
         {
           "name": "Malazgirt",
@@ -3432,7 +3432,7 @@
       "name": "tutulache",
       "alliance": "No Balls",
       "tribe": "Teutons",
-      "population": 6404,
+      "population": 6415,
       "villages": [
         {
           "name": "sat 02",
@@ -3762,7 +3762,7 @@
       "name": "liv",
       "alliance": "No Balls",
       "tribe": "Gauls",
-      "population": 5718,
+      "population": 5733,
       "villages": [
         {
           "name": "0a",
@@ -4171,7 +4171,7 @@
       "name": "Ollay",
       "alliance": "Clean Livin'",
       "tribe": "Gauls",
-      "population": 4269,
+      "population": 4273,
       "villages": [
         {
           "name": "Village 2",
@@ -4287,7 +4287,7 @@
       "name": "geta",
       "alliance": "No Balls",
       "tribe": "Gauls",
-      "population": 4055,
+      "population": 4061,
       "villages": [
         {
           "name": "Village 2",
@@ -5202,7 +5202,7 @@
       "name": "PLi!SsKeNn",
       "alliance": "Medal Collector",
       "tribe": "Gauls",
-      "population": 1308,
+      "population": 1309,
       "villages": [
         {
           "name": "Village 2",
@@ -5340,7 +5340,7 @@
       "name": "MOCA",
       "alliance": null,
       "tribe": "Teutons",
-      "population": 768,
+      "population": 769,
       "villages": [
         {
           "name": "01 A",
@@ -5722,6 +5722,22 @@
       ]
     },
     {
+      "id": 531,
+      "name": "adids",
+      "alliance": "???",
+      "tribe": "Gauls",
+      "population": 329,
+      "villages": [
+        {
+          "name": "adids",
+          "x": -28,
+          "y": -80,
+          "population": 249,
+          "is_capital": true
+        }
+      ]
+    },
+    {
       "id": 387,
       "name": "Crusader",
       "alliance": null,
@@ -5803,22 +5819,6 @@
           "y": -52,
           "population": 2,
           "is_capital": false
-        }
-      ]
-    },
-    {
-      "id": 531,
-      "name": "adids",
-      "alliance": "???",
-      "tribe": "Gauls",
-      "population": 297,
-      "villages": [
-        {
-          "name": "adids",
-          "x": -28,
-          "y": -80,
-          "population": 249,
-          "is_capital": true
         }
       ]
     },
