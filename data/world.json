@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_successful_scan_utc": "2026-12-15T01:47:54Z",
+  "last_successful_scan_utc": "2026-12-15T02:19:01Z",
   "players": [
     {
       "id": 315,
       "name": "EVIL",
       "alliance": "公敵",
       "tribe": "Teutons",
-      "population": 26816,
+      "population": 26828,
       "villages": [
         {
           "name": "x03. 보이스피싱",
@@ -410,7 +410,7 @@
       "name": "Massaro",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 16209,
+      "population": 16215,
       "villages": [
         {
           "name": "Aprozi",
@@ -1055,7 +1055,7 @@
       "name": "Flo",
       "alliance": "BC",
       "tribe": "Romans",
-      "population": 12760,
+      "population": 12764,
       "villages": [
         {
           "name": "Flo's Village 3",
@@ -1190,7 +1190,7 @@
       "name": "Gates",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 12282,
+      "population": 12291,
       "villages": [
         {
           "name": "公敵",
@@ -1902,7 +1902,7 @@
       "name": "valbananaaa",
       "alliance": "Sud",
       "tribe": "Romans",
-      "population": 10127,
+      "population": 10132,
       "villages": [
         {
           "name": "04 Der weiß-rote Süden",
@@ -2237,7 +2237,7 @@
       "name": "Sese",
       "alliance": "BC",
       "tribe": "Teutons",
-      "population": 9664,
+      "population": 9672,
       "villages": [
         {
           "name": "02-Best Clan",
@@ -2344,7 +2344,7 @@
       "name": "Jaguar",
       "alliance": "One Piece",
       "tribe": "Romans",
-      "population": 9057,
+      "population": 9068,
       "villages": [
         {
           "name": "Bolek i Lolek",
@@ -2523,7 +2523,7 @@
       "name": "Bibi",
       "alliance": "BC",
       "tribe": "Gauls",
-      "population": 8411,
+      "population": 8415,
       "villages": [
         {
           "name": "Bibi 2",
@@ -2709,7 +2709,7 @@
       "name": "Ekaterina",
       "alliance": "No Balls",
       "tribe": "Gauls",
-      "population": 8053,
+      "population": 8055,
       "villages": [
         {
           "name": "01 Enigma",
@@ -3074,7 +3074,7 @@
       "name": "DUSINKA",
       "alliance": "公敵",
       "tribe": "Gauls",
-      "population": 6968,
+      "population": 6970,
       "villages": [
         {
           "name": "01 Tears in heaven",
@@ -3432,7 +3432,7 @@
       "name": "tutulache",
       "alliance": "No Balls",
       "tribe": "Teutons",
-      "population": 6376,
+      "population": 6378,
       "villages": [
         {
           "name": "sat 02",
@@ -3690,7 +3690,7 @@
       "name": "M4LDITO",
       "alliance": "公敵",
       "tribe": "Romans",
-      "population": 6119,
+      "population": 6121,
       "villages": [
         {
           "name": "01] M.",
@@ -3848,69 +3848,76 @@
       "name": "Castro",
       "alliance": "BC",
       "tribe": "Romans",
-      "population": 5386,
+      "population": 5388,
       "villages": [
         {
           "name": "01. Cuba",
           "x": 20,
           "y": -2,
-          "population": 860,
+          "population": 892,
           "is_capital": true
         },
         {
           "name": "06. Conquest",
           "x": 21,
           "y": 2,
-          "population": 610,
+          "population": 632,
           "is_capital": false
         },
         {
-          "name": "Village 2",
+          "name": "09. Conquest II",
           "x": 19,
           "y": -5,
-          "population": 216,
+          "population": 365,
           "is_capital": false
         },
         {
           "name": "02. AAAA",
           "x": 95,
           "y": -31,
-          "population": 603,
+          "population": 643,
           "is_capital": false
         },
         {
           "name": "03. BBBB",
           "x": 96,
           "y": -28,
-          "population": 714,
+          "population": 758,
           "is_capital": false
         },
         {
           "name": "04. CCCC",
           "x": 95,
           "y": -28,
-          "population": 618,
+          "population": 674,
           "is_capital": false
         },
         {
           "name": "05. DDDD",
           "x": 94,
           "y": -23,
-          "population": 613,
+          "population": 643,
           "is_capital": false
         },
         {
           "name": "07. EEEE",
           "x": 95,
           "y": -24,
-          "population": 381,
+          "population": 483,
           "is_capital": false
         },
         {
           "name": "08. FFFF",
           "x": 100,
           "y": -23,
-          "population": 177,
+          "population": 296,
+          "is_capital": false
+        },
+        {
+          "name": "Village 10",
+          "x": 169,
+          "y": -1,
+          "population": 2,
           "is_capital": false
         }
       ]
@@ -4092,7 +4099,7 @@
       "name": "fideline",
       "alliance": null,
       "tribe": "Romans",
-      "population": 4288,
+      "population": 4292,
       "villages": [
         {
           "name": "FidelineRena",
@@ -4280,7 +4287,7 @@
       "name": "geta",
       "alliance": "No Balls",
       "tribe": "Gauls",
-      "population": 4039,
+      "population": 4053,
       "villages": [
         {
           "name": "Village 2",
@@ -4628,7 +4635,7 @@
       "name": "ch3cking",
       "alliance": null,
       "tribe": "Gauls",
-      "population": 2807,
+      "population": 2813,
       "villages": [
         {
           "name": "Village 2",
@@ -4686,7 +4693,7 @@
       "name": "Oana",
       "alliance": "BC",
       "tribe": "Romans",
-      "population": 2712,
+      "population": 2714,
       "villages": [
         {
           "name": "02-Oana",
@@ -4927,7 +4934,7 @@
       "name": "bad",
       "alliance": null,
       "tribe": "Teutons",
-      "population": 2197,
+      "population": 2200,
       "villages": [
         {
           "name": "00",
@@ -4987,7 +4994,7 @@
       "name": "Arie",
       "alliance": null,
       "tribe": "Romans",
-      "population": 1861,
+      "population": 1866,
       "villages": [
         {
           "name": "01",
